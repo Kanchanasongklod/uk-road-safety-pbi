@@ -19,9 +19,17 @@ expression stg_collision =
 		    #"Invoke Custom Function1" = Table.AddColumn(#"Filtered Hidden Files1", "Transform File", each #"Transform File"([Content])),
 		    #"Renamed Columns1" = Table.RenameColumns(#"Invoke Custom Function1", {"Name", "Source.Name"}),
 		    #"Removed Other Columns1" = Table.SelectColumns(#"Renamed Columns1", {"Source.Name", "Transform File"}),
-		    #"Expanded Table Column1" = Table.ExpandTableColumn(#"Removed Other Columns1", "Transform File", Table.ColumnNames(#"Transform File"(#"Sample File")))
+		    #"Expanded Table Column1" = Table.ExpandTableColumn(#"Removed Other Columns1", "Transform File", Table.ColumnNames(#"Transform File"(#"Sample File"))),
+		    #"Removed Other Columns" = Table.SelectColumns(#"Expanded Table Column1",{"collision_index", "collision_year", "date", "time", "local_authority_ons_district", "road_type", "speed_limit", "light_conditions", "urban_or_rural_area"}),
+		    #"Changed Type with Locale" = Table.TransformColumnTypes(#"Removed Other Columns", {{"date", type date}}, "en-GB"),
+		    #"Changed Type" = Table.TransformColumnTypes(#"Changed Type with Locale",{{"collision_year", Int64.Type}, {"collision_index", type text}, {"local_authority_ons_district", type text}, {"road_type", type text}, {"speed_limit", type text}, {"light_conditions", type text}, {"urban_or_rural_area", type text}, {"time", type time}}),
+		    #"Replaced Value" = Table.ReplaceValue(#"Changed Type","-1","ไม่ทราบ",Replacer.ReplaceValue,{"speed_limit"}),
+		    #"Added Custom" = Table.AddColumn(#"Replaced Value", "hour", each Time.Hour([time])),
+		    #"Changed Type1" = Table.TransformColumnTypes(#"Added Custom",{{"hour", Int64.Type}}),
+		    #"Added Custom1" = Table.AddColumn(#"Changed Type1", "time_band", each if [hour] <= 6 then "00-06" else if [hour] <= 9 then "07-09" else if [hour] <= 15 then "10-15" else if [hour] <= 18 then "16-18" else "19-23"),
+		    #"Changed Type2" = Table.TransformColumnTypes(#"Added Custom1",{{"time_band", type text}})
 		in
-		    #"Expanded Table Column1"
+		    #"Changed Type2"
 	lineageTag: 1e21620d-45d1-4948-a384-7fe121964a5c
 	queryGroup: Staging
 
