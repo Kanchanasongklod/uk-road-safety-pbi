@@ -27,11 +27,19 @@ queryGroup 'Transform File from stg_collision\Helper Queries'
 
 	annotation PBI_QueryGroupOrder = 0
 
+queryGroup 'Transform File from stg_casualty'
+
+	annotation PBI_QueryGroupOrder = 5
+
+queryGroup 'Transform File from stg_casualty\Helper Queries'
+
+	annotation PBI_QueryGroupOrder = 0
+
 annotation __PBI_TimeIntelligenceEnabled = 0
 
 annotation PBI_ProTooling = ["DevMode"]
 
-annotation PBI_QueryOrder = ["RootFolder","stg_collision","Sample File","Parameter1","Transform Sample File","Transform File"]
+annotation PBI_QueryOrder = ["RootFolder","stg_collision","Sample File","Parameter1","Transform Sample File","Transform File","stg_casualty","Sample File (2)","Parameter2","Transform Sample File (2)","Transform File (2)"]
 
 ref cultureInfo en-US
 

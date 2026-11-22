@@ -81,3 +81,71 @@ expression 'Transform File' =
 
 	annotation PBI_ResultType = Function
 
+expression Parameter2 = #"Sample File (2)" meta [IsParameterQuery=true, BinaryIdentifier=#"Sample File (2)", Type="Binary", IsParameterQueryRequired=true]
+	lineageTag: bdb3eb3c-ff7f-4401-a070-39d5fed1b936
+	queryGroup: 'Transform File from stg_casualty\Helper Queries'
+
+	annotation PBI_ResultType = Binary
+
+expression stg_casualty =
+		let
+		    Source = Folder.Files(RootFolder & "raw\stats19"),
+		    #"Filtered Rows" = Table.SelectRows(Source, each Text.Contains([Name], "statistics-casualty-")),
+		    #"Filtered Hidden Files1" = Table.SelectRows(#"Filtered Rows", each [Attributes]?[Hidden]? <> true),
+		    #"Invoke Custom Function1" = Table.AddColumn(#"Filtered Hidden Files1", "Transform File (2)", each #"Transform File (2)"([Content])),
+		    #"Renamed Columns1" = Table.RenameColumns(#"Invoke Custom Function1", {"Name", "Source.Name"}),
+		    #"Removed Other Columns1" = Table.SelectColumns(#"Renamed Columns1", {"Source.Name", "Transform File (2)"}),
+		    #"Expanded Table Column1" = Table.ExpandTableColumn(#"Removed Other Columns1", "Transform File (2)", Table.ColumnNames(#"Transform File (2)"(#"Sample File (2)"))),
+		    #"Removed Other Columns" = Table.SelectColumns(#"Expanded Table Column1",{"collision_index", "collision_year", "casualty_severity", "casualty_type", "casualty_adjusted_severity_serious"}),
+		    #"Changed Type" = Table.TransformColumnTypes(#"Removed Other Columns",{{"collision_index", type text}, {"collision_year", Int64.Type}, {"casualty_adjusted_severity_serious", type number}, {"casualty_severity", type text}, {"casualty_type", type text}})
+		in
+		    #"Changed Type"
+	lineageTag: 47ddcb0c-66de-41d2-aca9-3e544e07bbd3
+	queryGroup: Staging
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+
+expression 'Sample File (2)' =
+		let
+		    Source = Folder.Files(RootFolder & "raw\stats19"),
+		    #"Filtered Rows" = Table.SelectRows(Source, each Text.Contains([Name], "statistics-casualty-")),
+		    Navigation1 = #"Filtered Rows"{0}[Content]
+		in
+		    Navigation1
+	lineageTag: f2845432-fc9e-481d-8d6e-6588216a9d49
+	queryGroup: 'Transform File from stg_casualty\Helper Queries'
+
+	annotation PBI_ResultType = Binary
+
+expression 'Transform Sample File (2)' =
+		let
+		    Source = Csv.Document(Parameter2,[Delimiter=",", Columns=24, Encoding=1252, QuoteStyle=QuoteStyle.None]),
+		    #"Change Type" = Table.TransformColumnTypes(Source,{{"Column1", type text}, {"Column2", type text}, {"Column3", type text}, {"Column4", type text}, {"Column5", type text}, {"Column6", type text}, {"Column7", type text}, {"Column8", type text}, {"Column9", type text}, {"Column10", type text}, {"Column11", type text}, {"Column12", type text}, {"Column13", type text}, {"Column14", type text}, {"Column15", type text}, {"Column16", type text}, {"Column17", type text}, {"Column18", type text}, {"Column19", type text}, {"Column20", type text}, {"Column21", type text}, {"Column22", type text}, {"Column23", type text}, {"Column24", type text}}),
+		    #"Promoted Headers" = Table.PromoteHeaders(#"Change Type", [PromoteAllScalars=true])
+		in
+		    #"Promoted Headers"
+	lineageTag: 4f97d739-c822-4354-b482-a4764d9b224c
+	queryGroup: 'Transform File from stg_casualty'
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+
+expression 'Transform File (2)' =
+		let
+		    Source = (Parameter2 as binary) => let
+		        Source = Csv.Document(Parameter2,[Delimiter=",", Columns=24, Encoding=1252, QuoteStyle=QuoteStyle.None]),
+		        #"Change Type" = Table.TransformColumnTypes(Source,{{"Column1", type text}, {"Column2", type text}, {"Column3", type text}, {"Column4", type text}, {"Column5", type text}, {"Column6", type text}, {"Column7", type text}, {"Column8", type text}, {"Column9", type text}, {"Column10", type text}, {"Column11", type text}, {"Column12", type text}, {"Column13", type text}, {"Column14", type text}, {"Column15", type text}, {"Column16", type text}, {"Column17", type text}, {"Column18", type text}, {"Column19", type text}, {"Column20", type text}, {"Column21", type text}, {"Column22", type text}, {"Column23", type text}, {"Column24", type text}}),
+		        #"Promoted Headers" = Table.PromoteHeaders(#"Change Type", [PromoteAllScalars=true])
+		    in
+		        #"Promoted Headers"
+		in
+		    Source
+	mAttributes: [ FunctionQueryBinding = "{""exemplarFormulaName"":""Transform Sample File (2)""}" ]
+	lineageTag: 27e21ec2-7dbf-4aee-a8af-022c94715cd9
+	queryGroup: 'Transform File from stg_casualty\Helper Queries'
+
+	annotation PBI_ResultType = Function
+
