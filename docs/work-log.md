@@ -45,6 +45,11 @@
 
 ## Process
 
+งานอื่นใน Phase นี้:
+- สร้างไฟล์ Power BI แบบ .pbip ใน `powerbi/` เพื่อให้ Git เห็นว่าแก้ query และ measure บรรทัดไหน
+- สร้าง parameter `RootFolder` เก็บ path ของโฟลเดอร์ `data\` ให้คนที่ดาวน์โหลด repo แก้ path ที่เดียวแล้ว refresh ได้
+- แบ่งกลุ่ม query เป็น Staging, Dimension และ Fact
+
 ## Model
 
 ## Analyze

@@ -1,0 +1,6 @@
+expression RootFolder = "D:\Projects\uk-road-safety-pbi\data\" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: d352d1bc-32cb-4510-89bd-6c1e97771616
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Text

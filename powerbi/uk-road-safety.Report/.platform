@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "uk-road-safety"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "c7f1e34d-9256-4ab6-9ec8-8878c1534f93"
+  }
+}

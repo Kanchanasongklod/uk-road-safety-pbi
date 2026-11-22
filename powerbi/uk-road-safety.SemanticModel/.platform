@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "uk-road-safety"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "42465b27-9b49-49fc-8c78-f5cb360fc35c"
+  }
+}
