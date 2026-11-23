@@ -1,0 +1,32 @@
+table lk_urban_or_rural_area
+	lineageTag: 909c0471-ad61-41ba-9843-514913b7952b
+
+	column code
+		dataType: string
+		lineageTag: 27afb417-8185-4388-9dc5-9cb90137b8ef
+		summarizeBy: none
+		sourceColumn: code
+
+		annotation SummarizationSetBy = Automatic
+
+	column label
+		dataType: string
+		lineageTag: 81c36996-824c-4102-a5e6-c3835ca113ea
+		summarizeBy: none
+		sourceColumn: label
+
+		annotation SummarizationSetBy = Automatic
+
+	partition lk_urban_or_rural_area = m
+		mode: import
+		queryGroup: Dimension
+		source =
+				let
+				    Source = fnCodeLookup("collision", "urban_or_rural_area")
+				in
+				    Source
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

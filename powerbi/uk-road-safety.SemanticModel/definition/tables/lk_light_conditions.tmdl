@@ -1,0 +1,32 @@
+table lk_light_conditions
+	lineageTag: e1df95e6-30cc-4f86-ae6a-9f66ec00212e
+
+	column code
+		dataType: string
+		lineageTag: cc22a13b-db29-488e-be19-e95f60c07bd1
+		summarizeBy: none
+		sourceColumn: code
+
+		annotation SummarizationSetBy = Automatic
+
+	column label
+		dataType: string
+		lineageTag: b31f2c0a-c073-49d0-a2d8-0a5a05e7768f
+		summarizeBy: none
+		sourceColumn: label
+
+		annotation SummarizationSetBy = Automatic
+
+	partition lk_light_conditions = m
+		mode: import
+		queryGroup: Dimension
+		source =
+				let
+				    Source = fnCodeLookup("collision", "light_conditions")
+				in
+				    Source
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,32 @@
+table lk_road_type
+	lineageTag: d3b93cab-00f4-4810-8e41-297d40c50896
+
+	column code
+		dataType: string
+		lineageTag: 28187ee2-9e2d-46b7-a02c-1077b852dca5
+		summarizeBy: none
+		sourceColumn: code
+
+		annotation SummarizationSetBy = Automatic
+
+	column label
+		dataType: string
+		lineageTag: 3cb8a628-33f3-4d4c-b263-170d9b9f9fbd
+		summarizeBy: none
+		sourceColumn: label
+
+		annotation SummarizationSetBy = Automatic
+
+	partition lk_road_type = m
+		mode: import
+		queryGroup: Dimension
+		source =
+				let
+				    Source = fnCodeLookup("collision", "road_type")
+				in
+				    Source
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,32 @@
+table lk_casualty_severity
+	lineageTag: 5b418b12-49e4-4801-870e-48ac50dcbe7b
+
+	column code
+		dataType: string
+		lineageTag: 4e95c713-b742-41d6-ac09-a4fcd66846c2
+		summarizeBy: none
+		sourceColumn: code
+
+		annotation SummarizationSetBy = Automatic
+
+	column label
+		dataType: string
+		lineageTag: 6b0db3a7-d50a-49fe-8c79-84903a649a59
+		summarizeBy: none
+		sourceColumn: label
+
+		annotation SummarizationSetBy = Automatic
+
+	partition lk_casualty_severity = m
+		mode: import
+		queryGroup: Dimension
+		source =
+				let
+				    Source = fnCodeLookup("casualty", "casualty_severity")
+				in
+				    Source
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

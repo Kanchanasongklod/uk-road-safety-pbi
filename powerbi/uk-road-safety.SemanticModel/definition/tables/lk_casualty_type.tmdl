@@ -1,0 +1,44 @@
+table lk_casualty_type
+	lineageTag: 6f5849bf-1809-47fb-94be-06a5e93e7f7c
+
+	column code
+		dataType: string
+		lineageTag: 4a2899c6-10e0-457f-a9a5-3625163bec58
+		summarizeBy: none
+		sourceColumn: code
+
+		annotation SummarizationSetBy = Automatic
+
+	column label
+		dataType: string
+		lineageTag: 521dda35-642a-413b-82dd-c133a621efdd
+		summarizeBy: none
+		sourceColumn: label
+
+		annotation SummarizationSetBy = Automatic
+
+	column road_user_group
+		dataType: string
+		lineageTag: 38775724-1001-4392-8592-863572cf0d1f
+		summarizeBy: none
+		sourceColumn: road_user_group
+
+		annotation SummarizationSetBy = Automatic
+
+	partition lk_casualty_type = m
+		mode: import
+		queryGroup: Dimension
+		source =
+				let
+				    Source = fnCodeLookup("casualty", "casualty_type"),
+				    Custom1 = Table.SelectRows(Source, each not ([code] = "23" and [label] = "Personal Powered Transporter")),
+				    Custom2 = Table.InsertRows(Custom1, Table.RowCount(Custom1), {[code = "33", label = "Personal powered transporter"]}),
+				    #"Merged Queries" = Table.NestedJoin(Custom2, {"code"}, stg_road_user_group, {"code"}, "stg_road_user_group", JoinKind.LeftOuter),
+				    #"Expanded stg_road_user_group" = Table.ExpandTableColumn(#"Merged Queries", "stg_road_user_group", {"road_user_group"}, {"road_user_group"})
+				in
+				    #"Expanded stg_road_user_group"
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+
