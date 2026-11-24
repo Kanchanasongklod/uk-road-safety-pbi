@@ -1,0 +1,4 @@
+relationship AutoDetected_e521aa25-4eb0-496c-bfc3-f84f594f5f7f
+	fromColumn: fact_casualty.collision_index
+	toColumn: fact_collision.collision_index
+

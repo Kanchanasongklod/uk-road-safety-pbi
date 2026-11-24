@@ -1,0 +1,59 @@
+table fact_casualty
+	lineageTag: 9cc6cc05-6600-48d0-91de-fb1f6019b8f4
+
+	column collision_index
+		dataType: string
+		lineageTag: e5f80da8-a0c0-48cc-8b71-d56277d74b8d
+		summarizeBy: none
+		sourceColumn: collision_index
+
+		annotation SummarizationSetBy = Automatic
+
+	column collision_year
+		dataType: int64
+		formatString: 0
+		lineageTag: 373e5a07-9395-48b4-a4e1-9311057721eb
+		summarizeBy: sum
+		sourceColumn: collision_year
+
+		annotation SummarizationSetBy = Automatic
+
+	column casualty_severity
+		dataType: string
+		lineageTag: 19bd408a-78f0-4205-9506-afc6e2cdeb0b
+		summarizeBy: none
+		sourceColumn: casualty_severity
+
+		annotation SummarizationSetBy = Automatic
+
+	column casualty_type
+		dataType: string
+		lineageTag: 3f315e49-10d3-481b-b2b5-b39a46a4eb04
+		summarizeBy: none
+		sourceColumn: casualty_type
+
+		annotation SummarizationSetBy = Automatic
+
+	column casualty_adjusted_severity_serious
+		dataType: double
+		lineageTag: e0f46d66-18c8-4f8c-a68e-206e1a7f2697
+		summarizeBy: sum
+		sourceColumn: casualty_adjusted_severity_serious
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition fact_casualty = m
+		mode: import
+		queryGroup: Fact
+		source =
+				let
+				    Source = stg_casualty
+				in
+				    Source
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

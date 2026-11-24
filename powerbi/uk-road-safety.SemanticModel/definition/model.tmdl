@@ -39,7 +39,7 @@ annotation __PBI_TimeIntelligenceEnabled = 0
 
 annotation PBI_ProTooling = ["DevMode"]
 
-annotation PBI_QueryOrder = ["RootFolder","stg_collision","Sample File","Parameter1","Transform Sample File","Transform File","stg_casualty","Sample File (2)","Parameter2","Transform Sample File (2)","Transform File (2)","stg_code_list","fnCodeLookup","lk_light_conditions","lk_road_type","lk_urban_or_rural_area","lk_casualty_severity","lk_casualty_type","dim_area","stg_road_user_group","stg_population","stg_la_code_map","fact_population"]
+annotation PBI_QueryOrder = ["RootFolder","stg_collision","Sample File","Parameter1","Transform Sample File","Transform File","stg_casualty","Sample File (2)","Parameter2","Transform Sample File (2)","Transform File (2)","stg_code_list","fnCodeLookup","lk_light_conditions","lk_road_type","lk_urban_or_rural_area","lk_casualty_severity","lk_casualty_type","dim_area","stg_road_user_group","stg_population","stg_la_code_map","fact_population","fact_collision","fact_casualty"]
 
 ref table lk_light_conditions
 ref table lk_road_type
@@ -48,6 +48,8 @@ ref table lk_casualty_severity
 ref table lk_casualty_type
 ref table dim_area
 ref table fact_population
+ref table fact_collision
+ref table fact_casualty
 
 ref cultureInfo en-US
 

@@ -80,6 +80,12 @@
 - ผลลัพธ์: collision 202,452 แถว casualty 256,155 แถว `collision_index` ไม่ซ้ำ ผู้บาดเจ็บที่ไม่มีอุบัติเหตุแม่ 0 แถว รหัสที่ไม่มีชื่อใน lookup (casualty_type, casualty_severity, light_conditions, road_type, urban_or_rural_area) 0 ทุกตัว รหัสซ้ำใน lookup 5 ตัวและ `dim_area` 0 `speed_limit` ไม่มี -1 เหลือ (เป็น "ไม่ทราบ" 3 แถว) `area_code` ที่ไม่มีใน `dim_area` 0 แถว อุบัติเหตุที่พื้นที่ไม่มีประชากร 63 แถว เป็น EHEATHROW ทั้งหมด (33 ในปี 2024 และ 30 ในปี 2025) ผลรวมประชากรเท่ากับแถว GREAT BRITAIN ทั้ง 2 ปี
 - ปัญหาและวิธีแก้: merge ครั้งแรกของบางข้อเลือกคอลัมน์ผิด และติ๊ก fuzzy matching ไว้ ซึ่งนับค่าที่คล้ายกันว่าเป็นคู่ จึงลบขั้นแล้ว merge ใหม่แบบตรงตัว
 
+### สร้างตาราง fact และ export ตารางที่ clean แล้ว
+- ทำอะไร: สร้าง `fact_collision` และ `fact_casualty` ด้วย Reference จาก `stg_collision` และ `stg_casualty` โหลดตาราง fact 3 ตาราง `dim_area` และ lookup 5 ตัวเข้า model แล้ว export ทั้ง 9 ตารางเป็น CSV ลง `data/processed/` ด้วย Export Data ของ DAX Studio (UTF-8 และใส่เครื่องหมายคำพูดทุกช่องข้อความ) และเขียน `docs/data-dictionary.md`
+- ทำไม: ใช้ Reference เพื่อให้แก้ขั้น clean ที่ staging ที่เดียวแล้วตาราง fact ได้ผลตาม ไฟล์ CSV ให้คนที่ไม่มี Power BI ดูข้อมูลที่ clean แล้วได้ และชื่อพื้นที่บางชื่อมีจุลภาค จึงต้องใส่เครื่องหมายคำพูด
+- ผลลัพธ์: model มี 9 ตาราง ไม่มีตาราง staging ไฟล์ CSV 9 ไฟล์มีจำนวนแถวเท่ากับตารางใน model (fact_collision 202,452 fact_casualty 256,155 fact_population 700 dim_area 351 และ lookup 3, 32, 6, 8, 4) ไฟล์ใหญ่สุดคือ fact_collision.csv ไม่เกิน 50 MB data dictionary มี 33 คอลัมน์ และเปลี่ยนสถานะแถวชื่อคอลัมน์ไม่ตรงใน `docs/data-quality-log.md` เป็นแก้แล้ว
+- ปัญหาและวิธีแก้: กด Ctrl+S ก่อน Close & Apply ไฟล์จึงยังไม่มีตาราง fact ใหม่ แก้โดย Close & Apply แล้วบันทึกอีกครั้ง และ DAX Studio เขียน time ใน CSV พร้อมวันที่ 1899-12-30 จึงเขียนหมายเหตุไว้ใน data dictionary
+
 งานอื่นใน Phase นี้:
 - สร้างไฟล์ Power BI แบบ .pbip ใน `powerbi/` เพื่อให้ Git เห็นว่าแก้ query และ measure บรรทัดไหน
 - สร้าง parameter `RootFolder` เก็บ path ของโฟลเดอร์ `data\` ให้คนที่ดาวน์โหลด repo แก้ path ที่เดียวแล้ว refresh ได้

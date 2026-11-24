@@ -1,0 +1,120 @@
+table fact_collision
+	lineageTag: 9834aff8-5058-4fa5-a6ac-3f67c58bc1fd
+
+	column collision_index
+		dataType: string
+		lineageTag: 902a69c1-c214-4de3-a196-27d521212e3b
+		summarizeBy: none
+		sourceColumn: collision_index
+
+		annotation SummarizationSetBy = Automatic
+
+	column collision_year
+		dataType: int64
+		formatString: 0
+		lineageTag: 09b46243-6e19-4f6d-b7fe-8e09cbed68b9
+		summarizeBy: none
+		sourceColumn: collision_year
+
+		annotation SummarizationSetBy = Automatic
+
+	column date
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 6052a4ce-83b5-45e9-9354-26dedf264de5
+		summarizeBy: none
+		sourceColumn: date
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column time
+		dataType: dateTime
+		formatString: Long Time
+		lineageTag: 87f7ed3f-8200-4128-a9fe-3dd3da131b36
+		summarizeBy: none
+		sourceColumn: time
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Time
+
+	column local_authority_ons_district
+		dataType: string
+		lineageTag: cb1e9872-0e3f-47c9-a518-84014b78711a
+		summarizeBy: none
+		sourceColumn: local_authority_ons_district
+
+		annotation SummarizationSetBy = Automatic
+
+	column road_type
+		dataType: string
+		lineageTag: ecab1025-1fc8-4664-b797-6e9a82428a00
+		summarizeBy: none
+		sourceColumn: road_type
+
+		annotation SummarizationSetBy = Automatic
+
+	column speed_limit
+		dataType: string
+		lineageTag: b5455ab3-2e61-4237-9c00-6ac23e65224e
+		summarizeBy: none
+		sourceColumn: speed_limit
+
+		annotation SummarizationSetBy = Automatic
+
+	column light_conditions
+		dataType: string
+		lineageTag: 876bf15d-ef84-4e8f-a218-ea92e89bc47d
+		summarizeBy: none
+		sourceColumn: light_conditions
+
+		annotation SummarizationSetBy = Automatic
+
+	column urban_or_rural_area
+		dataType: string
+		lineageTag: e0efb45d-ff5e-4a75-b1e8-1b0151b12d93
+		summarizeBy: none
+		sourceColumn: urban_or_rural_area
+
+		annotation SummarizationSetBy = Automatic
+
+	column hour
+		dataType: int64
+		formatString: 0
+		lineageTag: 90b80f56-75f4-4401-bf57-6ef41f1bb18b
+		summarizeBy: none
+		sourceColumn: hour
+
+		annotation SummarizationSetBy = Automatic
+
+	column time_band
+		dataType: string
+		lineageTag: a03d1b6b-b065-4830-a50b-336a8164aa7a
+		summarizeBy: none
+		sourceColumn: time_band
+
+		annotation SummarizationSetBy = Automatic
+
+	column area_code
+		dataType: string
+		lineageTag: 57cf5403-eb33-4d60-be77-19c22b5dda2d
+		summarizeBy: none
+		sourceColumn: area_code
+
+		annotation SummarizationSetBy = Automatic
+
+	partition fact_collision = m
+		mode: import
+		queryGroup: Fact
+		source =
+				let
+				    Source = stg_collision
+				in
+				    Source
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+
