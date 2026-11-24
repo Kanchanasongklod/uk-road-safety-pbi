@@ -1,0 +1,139 @@
+{
+  "version": "1.1.0",
+  "diagrams": [
+    {
+      "ordinal": 0,
+      "scrollPosition": {
+        "x": 0,
+        "y": 0
+      },
+      "nodes": [
+        {
+          "location": {
+            "x": 10,
+            "y": 292
+          },
+          "nodeIndex": "dim_area",
+          "nodeLineageTag": "b3fb382d-0a51-4a26-bc4d-e0d8631d0160",
+          "size": {
+            "height": 128,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 10,
+            "y": 474
+          },
+          "nodeIndex": "fact_population",
+          "nodeLineageTag": "0109d1cf-9945-474e-8ee2-050337538147",
+          "size": {
+            "height": 128,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1148,
+            "y": 0
+          },
+          "nodeIndex": "lk_casualty_severity",
+          "nodeLineageTag": "5b418b12-49e4-4801-870e-48ac50dcbe7b",
+          "size": {
+            "height": 128,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 883,
+            "y": 0
+          },
+          "nodeIndex": "lk_casualty_type",
+          "nodeLineageTag": "6f5849bf-1809-47fb-94be-06a5e93e7f7c",
+          "size": {
+            "height": 152,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 28,
+            "y": 0
+          },
+          "nodeIndex": "lk_light_conditions",
+          "nodeLineageTag": "e1df95e6-30cc-4f86-ae6a-9f66ec00212e",
+          "size": {
+            "height": 128,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 313,
+            "y": 0
+          },
+          "nodeIndex": "lk_road_type",
+          "nodeLineageTag": "d3b93cab-00f4-4810-8e41-297d40c50896",
+          "size": {
+            "height": 128,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 603,
+            "y": 0
+          },
+          "nodeIndex": "lk_urban_or_rural_area",
+          "nodeLineageTag": "909c0471-ad61-41ba-9843-514913b7952b",
+          "size": {
+            "height": 128,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 705,
+            "y": 233
+          },
+          "nodeIndex": "fact_casualty",
+          "nodeLineageTag": "9cc6cc05-6600-48d0-91de-fb1f6019b8f4",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 355,
+            "y": 179
+          },
+          "nodeIndex": "fact_collision",
+          "nodeLineageTag": "9834aff8-5058-4fa5-a6ac-3f67c58bc1fd",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        }
+      ],
+      "name": "All tables",
+      "zoomValue": 100,
+      "pinKeyFieldsToTop": false,
+      "showExtraHeaderInfo": false,
+      "hideKeyFieldsWhenCollapsed": false,
+      "tablesLocked": false
+    }
+  ],
+  "selectedDiagram": "All tables",
+  "defaultDiagram": "All tables"
+}
