@@ -50,6 +50,7 @@ ref table dim_area
 ref table fact_population
 ref table fact_collision
 ref table fact_casualty
+ref table dim_date
 
 ref cultureInfo en-US
 

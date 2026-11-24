@@ -1,0 +1,57 @@
+table dim_date
+	lineageTag: 618f51b7-bd52-40db-8764-3ed2f0f4709c
+	dataCategory: Time
+
+	column Date
+		isKey
+		formatString: Long Date
+		lineageTag: 4a3a1079-25c8-4a38-b5fe-a4b6a4836133
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Date]
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Year = YEAR ( dim_date[Date] )
+		formatString: 0
+		lineageTag: 0840b7d0-49fa-4b11-87e9-f04969c5ff10
+		summarizeBy: none
+
+		annotation SummarizationSetBy = User
+
+	column 'Month No' = MONTH ( dim_date[Date] )
+		formatString: 0
+		lineageTag: 6c9ee4fc-fb72-414e-8a09-6a5317cc0b9f
+		summarizeBy: none
+
+		annotation SummarizationSetBy = User
+
+	column 'Month Name' = FORMAT ( dim_date[Date], "mmmm", "en-US" )
+		lineageTag: 8b26c50d-3b85-495a-98f5-42b813f1803c
+		summarizeBy: none
+		sortByColumn: 'Month No'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Day of Week No' = WEEKDAY ( dim_date[Date], 2 )
+		formatString: 0
+		lineageTag: e658bbf2-9b86-429a-9b81-96dcaf2bbba7
+		summarizeBy: none
+
+		annotation SummarizationSetBy = User
+
+	column 'Day of Week' = FORMAT ( dim_date[Date], "dddd", "en-US" )
+		lineageTag: 37c9c80e-2460-4408-abab-62ffe4922482
+		summarizeBy: none
+		sortByColumn: 'Day of Week No'
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dim_date = calculated
+		mode: import
+		source = CALENDAR ( DATE ( 2024, 1, 1 ), DATE ( 2025, 12, 31 ) )
+
+	annotation PBI_Id = 34e6a84c54104deb9a0a573211898668
+

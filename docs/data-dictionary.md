@@ -24,6 +24,12 @@
 | fact_population | population | Whole number | ประชากรประมาณการกลางปีของพื้นที่ | Table7 | 94620 |
 | dim_area | Code | Text | รหัสพื้นที่ 350 เขตจาก ONS และ EHEATHROW | Table7 (Geography 5 ระดับ) และเพิ่มแถว EHEATHROW เอง | E06000047 |
 | dim_area | Name | Text | ชื่อพื้นที่ | Table7 | County Durham |
+| dim_date | Date | Date | วันที่ 1 แถวต่อ 1 วัน ตั้งแต่ 2024-01-01 ถึง 2025-12-31 ใช้เป็นตารางวันที่ของ model | สร้างด้วย DAX CALENDAR | 2024-01-01 |
+| dim_date | Year | Whole number | ปี | สร้างจาก Date ด้วย YEAR | 2024 |
+| dim_date | Month No | Whole number | เลขเดือน 1–12 ใช้เรียง Month Name | สร้างจาก Date ด้วย MONTH | 1 |
+| dim_date | Month Name | Text | ชื่อเดือนภาษาอังกฤษ เรียงตาม Month No | สร้างจาก Date ด้วย FORMAT | January |
+| dim_date | Day of Week No | Whole number | เลขวันในสัปดาห์ จันทร์ = 1 ถึงอาทิตย์ = 7 ใช้เรียง Day of Week | สร้างจาก Date ด้วย WEEKDAY | 1 |
+| dim_date | Day of Week | Text | ชื่อวันภาษาอังกฤษ เรียงตาม Day of Week No | สร้างจาก Date ด้วย FORMAT | Monday |
 | lk_casualty_type | code | Text | รหัสประเภทผู้บาดเจ็บ | data guide ชีต 2024_code_list และเพิ่มรหัส 33 เอง | 33 |
 | lk_casualty_type | label | Text | ชื่อประเภทผู้บาดเจ็บ รหัส -1 แสดงเป็น "ไม่ทราบ" | data guide ชีต 2024_code_list | Personal powered transporter |
 | lk_casualty_type | road_user_group | Text | กลุ่มผู้ใช้ถนน 9 กลุ่ม | data/reference/road-user-group.csv | ยานพาหนะไฟฟ้าส่วนบุคคล |

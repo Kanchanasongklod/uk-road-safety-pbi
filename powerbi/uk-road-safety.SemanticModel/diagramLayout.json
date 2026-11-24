@@ -4,7 +4,7 @@
     {
       "ordinal": 0,
       "scrollPosition": {
-        "x": 0,
+        "x": 93,
         "y": 0
       },
       "nodes": [
@@ -121,6 +121,18 @@
           "nodeLineageTag": "9834aff8-5058-4fa5-a6ac-3f67c58bc1fd",
           "size": {
             "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1422,
+            "y": 201
+          },
+          "nodeIndex": "dim_date",
+          "size": {
+            "height": 200,
             "width": 234
           },
           "zIndex": 0
