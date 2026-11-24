@@ -84,6 +84,7 @@
 - สร้างไฟล์ Power BI แบบ .pbip ใน `powerbi/` เพื่อให้ Git เห็นว่าแก้ query และ measure บรรทัดไหน
 - สร้าง parameter `RootFolder` เก็บ path ของโฟลเดอร์ `data\` ให้คนที่ดาวน์โหลด repo แก้ path ที่เดียวแล้ว refresh ได้
 - แบ่งกลุ่ม query เป็น Staging, Dimension และ Fact
+- แคปภาพก่อนและหลัง clean ของปัญหา 4 เรื่องไว้ใน `images/` ได้แก่ วันที่เป็นข้อความ, รหัส casualty_type ซ้ำและขาด, รหัสพื้นที่ใหม่ของ Barnsley และ Sheffield และ speed_limit เป็น -1
 
 ## Model
 
