@@ -1,0 +1,63 @@
+table _Measures
+	lineageTag: 0c986622-9427-4be0-84bc-f08ac26681cd
+
+	/// จำนวนอุบัติเหตุ นับแถวใน fact_collision
+	measure Collisions = COUNTROWS ( fact_collision )
+		formatString: 0
+		displayFolder: ปริมาณ
+		lineageTag: 31b1c208-23c6-4c68-a262-054be494e433
+
+	/// จำนวนผู้บาดเจ็บทุกระดับ นับแถวใน fact_casualty
+	measure Casualties = COUNTROWS ( fact_casualty )
+		formatString: 0
+		displayFolder: ปริมาณ
+		lineageTag: 0caf5f26-d1c5-4930-83cf-55b742f31d9a
+
+	/// จำนวนผู้เสียชีวิต นับแถวใน fact_casualty ที่ casualty_severity = 1
+	measure Killed = CALCULATE ( COUNTROWS ( fact_casualty ), fact_casualty[casualty_severity] = "1" )
+		formatString: 0
+		displayFolder: ปริมาณ
+		lineageTag: 344d0325-f85d-46ad-acfd-e82b920eef2a
+
+	/// ผู้เสียชีวิตหรือบาดเจ็บสาหัส แบบปรับแก้ เท่ากับ Killed บวกผลรวม casualty_adjusted_severity_serious
+	measure KSI = [Killed] + SUM ( fact_casualty[casualty_adjusted_severity_serious] )
+		formatString: 0.0
+		displayFolder: ความรุนแรง
+		lineageTag: 188586d4-8a97-49f1-a393-3f016c79f156
+
+	/// KSI ต่อผู้บาดเจ็บ 100 คน เท่ากับ KSI ÷ Casualties × 100
+	measure 'KSI per 100 Casualties' = DIVIDE ( [KSI], [Casualties] ) * 100
+		formatString: 0.0
+		displayFolder: ความรุนแรง
+		lineageTag: 20175170-568c-4b22-b83e-fed5a3290386
+
+	/// สัดส่วนผู้บาดเจ็บของกลุ่มผู้ใช้ถนน เท่ากับ Casualties ของกลุ่ม ÷ Casualties ทุกกลุ่มในปีและพื้นที่เดียวกัน ใช้คู่กับ road_user_group ใน lk_casualty_type
+	measure '% of Casualties' = DIVIDE ( [Casualties], CALCULATE ( [Casualties], REMOVEFILTERS ( lk_casualty_type ) ) )
+		formatString: #,0.0%;-#,0.0%;#,0.0%
+		displayFolder: สัดส่วน
+		lineageTag: a01ec22b-985c-4902-ba4a-877efddd23d9
+
+	/// ผู้เสียชีวิตหรือบาดเจ็บสาหัส ตามที่ตำรวจบันทึก ไม่ปรับแก้ นับแถวที่ casualty_severity = 1 หรือ 2
+	measure 'KSI (unadjusted)' = CALCULATE ( COUNTROWS ( fact_casualty ), fact_casualty[casualty_severity] IN { "1", "2" } )
+		formatString: 0
+		displayFolder: ความรุนแรง
+		lineageTag: 52122511-03e2-41a7-9f66-eaf7e224f6f4
+
+	/// ผู้เสียชีวิตต่อผู้บาดเจ็บ 100 คน เท่ากับ Killed ÷ Casualties × 100
+	measure 'Killed per 100 Casualties' = DIVIDE ( [Killed], [Casualties] ) * 100
+		formatString: 0.00
+		displayFolder: ความรุนแรง
+		lineageTag: db756679-484b-4e66-9ebe-787e362dfbdf
+
+	partition _Measures = m
+		mode: import
+		source =
+				let
+				    Source = Table.FromRows(Json.Document(Binary.Decompress(Binary.FromText("i44FAA==", BinaryEncoding.Base64), Compression.Deflate)), let _t = ((type nullable text) meta [Serialized.Text = true]) in type table [Column1 = _t]),
+				    #"Changed Type" = Table.TransformColumnTypes(Source,{{"Column1", type text}}),
+				    #"Removed Columns" = Table.RemoveColumns(#"Changed Type",{"Column1"})
+				in
+				    #"Removed Columns"
+
+	annotation PBI_ResultType = Table
+

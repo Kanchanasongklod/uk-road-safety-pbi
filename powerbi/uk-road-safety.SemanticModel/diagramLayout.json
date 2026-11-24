@@ -4,27 +4,27 @@
     {
       "ordinal": 0,
       "scrollPosition": {
-        "x": 93,
+        "x": 333,
         "y": 0
       },
       "nodes": [
         {
           "location": {
-            "x": 10,
-            "y": 292
+            "x": 19,
+            "y": 460
           },
           "nodeIndex": "dim_area",
           "nodeLineageTag": "b3fb382d-0a51-4a26-bc4d-e0d8631d0160",
           "size": {
-            "height": 128,
-            "width": 234
+            "height": 145,
+            "width": 244
           },
-          "zIndex": 0
+          "zIndex": 1
         },
         {
           "location": {
-            "x": 10,
-            "y": 474
+            "x": 379,
+            "y": 581
           },
           "nodeIndex": "fact_population",
           "nodeLineageTag": "0109d1cf-9945-474e-8ee2-050337538147",
@@ -32,7 +32,7 @@
             "height": 128,
             "width": 234
           },
-          "zIndex": 0
+          "zIndex": 2
         },
         {
           "location": {
@@ -45,7 +45,7 @@
             "height": 128,
             "width": 234
           },
-          "zIndex": 0
+          "zIndex": 3
         },
         {
           "location": {
@@ -58,7 +58,7 @@
             "height": 152,
             "width": 234
           },
-          "zIndex": 0
+          "zIndex": 4
         },
         {
           "location": {
@@ -71,7 +71,7 @@
             "height": 128,
             "width": 234
           },
-          "zIndex": 0
+          "zIndex": 5
         },
         {
           "location": {
@@ -84,7 +84,7 @@
             "height": 128,
             "width": 234
           },
-          "zIndex": 0
+          "zIndex": 6
         },
         {
           "location": {
@@ -97,7 +97,7 @@
             "height": 128,
             "width": 234
           },
-          "zIndex": 0
+          "zIndex": 7
         },
         {
           "location": {
@@ -110,7 +110,7 @@
             "height": 200,
             "width": 234
           },
-          "zIndex": 0
+          "zIndex": 8
         },
         {
           "location": {
@@ -123,16 +123,30 @@
             "height": 300,
             "width": 234
           },
-          "zIndex": 0
+          "zIndex": 10
         },
         {
           "location": {
-            "x": 1422,
-            "y": 201
+            "x": 29,
+            "y": 184
           },
           "nodeIndex": "dim_date",
+          "nodeLineageTag": "618f51b7-bd52-40db-8764-3ed2f0f4709c",
           "size": {
             "height": 200,
+            "width": 234
+          },
+          "zIndex": 9
+        },
+        {
+          "location": {
+            "x": 1413,
+            "y": 302.5
+          },
+          "nodeIndex": "_Measures",
+          "nodeLineageTag": "0c986622-9427-4be0-84bc-f08ac26681cd",
+          "size": {
+            "height": 104,
             "width": 234
           },
           "zIndex": 0
