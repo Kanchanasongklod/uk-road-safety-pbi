@@ -2,3 +2,35 @@ relationship AutoDetected_e521aa25-4eb0-496c-bfc3-f84f594f5f7f
 	fromColumn: fact_casualty.collision_index
 	toColumn: fact_collision.collision_index
 
+relationship fdb591ef-b2ad-d6df-4f48-7d7abaf4e9c1
+	fromColumn: fact_collision.date
+	toColumn: dim_date.Date
+
+relationship e68f5df3-d163-ce47-303c-54e84afa8cfd
+	fromColumn: fact_population.Code
+	toColumn: dim_area.Code
+
+relationship 7bedb75d-c061-a5dc-3e76-4ba3d1744b02
+	fromColumn: fact_collision.light_conditions
+	toColumn: lk_light_conditions.code
+
+relationship 1c94d965-86f9-6b98-6ac5-7bdf32bb20ab
+	fromColumn: fact_collision.road_type
+	toColumn: lk_road_type.code
+
+relationship f7033f9a-b15b-00bf-a0bb-e129c2877fbb
+	fromColumn: fact_collision.urban_or_rural_area
+	toColumn: lk_urban_or_rural_area.code
+
+relationship 44faf9bc-cca7-ea68-0646-429c733c763a
+	fromColumn: fact_casualty.casualty_type
+	toColumn: lk_casualty_type.code
+
+relationship 5e09da9f-5cce-996f-ca38-c5979cef0c04
+	fromColumn: fact_casualty.casualty_severity
+	toColumn: lk_casualty_severity.code
+
+relationship 918d4429-4e7d-50f5-c01b-c3106e089d06
+	fromColumn: fact_collision.area_code
+	toColumn: dim_area.Code
+

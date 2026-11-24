@@ -13,7 +13,7 @@ table fact_collision
 		dataType: int64
 		formatString: 0
 		lineageTag: 09b46243-6e19-4f6d-b7fe-8e09cbed68b9
-		summarizeBy: none
+		summarizeBy: sum
 		sourceColumn: collision_year
 
 		annotation SummarizationSetBy = Automatic
@@ -84,7 +84,7 @@ table fact_collision
 		dataType: int64
 		formatString: 0
 		lineageTag: 90b80f56-75f4-4401-bf57-6ef41f1bb18b
-		summarizeBy: none
+		summarizeBy: sum
 		sourceColumn: hour
 
 		annotation SummarizationSetBy = Automatic
