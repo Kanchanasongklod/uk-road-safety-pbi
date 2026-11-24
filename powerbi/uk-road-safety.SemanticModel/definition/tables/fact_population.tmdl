@@ -1,0 +1,49 @@
+table fact_population
+	lineageTag: 0109d1cf-9945-474e-8ee2-050337538147
+
+	column year
+		dataType: int64
+		formatString: 0
+		lineageTag: 779050e9-b6bd-4b47-bcfb-c3f03e5675c1
+		summarizeBy: sum
+		sourceColumn: year
+
+		annotation SummarizationSetBy = Automatic
+
+	column Code
+		dataType: string
+		lineageTag: fe8d7789-4283-48f4-b25b-b64e6ea7638c
+		summarizeBy: none
+		sourceColumn: Code
+
+		annotation SummarizationSetBy = Automatic
+
+	column population
+		dataType: int64
+		formatString: 0
+		lineageTag: 7fcd2b75-ef75-4b7b-8999-8e75f0b6dfc2
+		summarizeBy: sum
+		sourceColumn: population
+
+		annotation SummarizationSetBy = Automatic
+
+	partition fact_population = m
+		mode: import
+		queryGroup: Fact
+		source =
+				let
+				    Source = stg_population,
+				    #"Filtered Rows" = Table.SelectRows(Source, each ([Geography] = "Council Area" or [Geography] = "London Borough" or [Geography] = "Metropolitan District" or [Geography] = "Non-metropolitan District" or [Geography] = "Unitary Authority")),
+				    #"Removed Other Columns" = Table.SelectColumns(#"Filtered Rows",{"Code", "Mid-2025", "Mid-2024"}),
+				    #"Unpivoted Only Selected Columns" = Table.Unpivot(#"Removed Other Columns", {"Mid-2025", "Mid-2024"}, "Attribute", "Value"),
+				    #"Replaced Value" = Table.ReplaceValue(#"Unpivoted Only Selected Columns","Mid-2024","2024",Replacer.ReplaceValue,{"Attribute"}),
+				    #"Replaced Value1" = Table.ReplaceValue(#"Replaced Value","Mid-2025","2025",Replacer.ReplaceValue,{"Attribute"}),
+				    #"Renamed Columns" = Table.RenameColumns(#"Replaced Value1",{{"Attribute", "year"}, {"Value", "population"}}),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Renamed Columns",{{"year", Int64.Type}, {"population", Int64.Type}, {"Code", type text}})
+				in
+				    #"Changed Type"
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

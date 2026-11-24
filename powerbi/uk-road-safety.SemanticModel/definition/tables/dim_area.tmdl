@@ -1,0 +1,36 @@
+table dim_area
+	lineageTag: b3fb382d-0a51-4a26-bc4d-e0d8631d0160
+
+	column Code
+		dataType: string
+		lineageTag: 2c0e395d-7c1a-4b55-b7e8-bf0214a721ac
+		summarizeBy: none
+		sourceColumn: Code
+
+		annotation SummarizationSetBy = Automatic
+
+	column Name
+		dataType: string
+		lineageTag: 27fb653d-a9ff-4e29-be61-78ae7f53703b
+		summarizeBy: none
+		sourceColumn: Name
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dim_area = m
+		mode: import
+		queryGroup: Dimension
+		source =
+				let
+				    Source = stg_population,
+				    #"Filtered Rows" = Table.SelectRows(Source, each ([Geography] = "Council Area" or [Geography] = "London Borough" or [Geography] = "Metropolitan District" or [Geography] = "Non-metropolitan District" or [Geography] = "Unitary Authority")),
+				    #"Removed Other Columns" = Table.SelectColumns(#"Filtered Rows",{"Code", "Name"}),
+				    Custom1 = Table.InsertRows(#"Removed Other Columns", Table.RowCount(#"Removed Other Columns"), {[Code = "EHEATHROW", Name = "London Airport (Heathrow)"]}),
+				    #"Changed Type" = Table.TransformColumnTypes(Custom1,{{"Code", type text}, {"Name", type text}})
+				in
+				    #"Changed Type"
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

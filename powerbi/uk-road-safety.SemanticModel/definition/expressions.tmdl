@@ -27,9 +27,14 @@ expression stg_collision =
 		    #"Added Custom" = Table.AddColumn(#"Replaced Value", "hour", each Time.Hour([time])),
 		    #"Changed Type1" = Table.TransformColumnTypes(#"Added Custom",{{"hour", Int64.Type}}),
 		    #"Added Custom1" = Table.AddColumn(#"Changed Type1", "time_band", each if [hour] <= 6 then "00-06" else if [hour] <= 9 then "07-09" else if [hour] <= 15 then "10-15" else if [hour] <= 18 then "16-18" else "19-23"),
-		    #"Changed Type2" = Table.TransformColumnTypes(#"Added Custom1",{{"time_band", type text}})
+		    #"Changed Type2" = Table.TransformColumnTypes(#"Added Custom1",{{"time_band", type text}}),
+		    #"Merged Queries" = Table.NestedJoin(#"Changed Type2", {"local_authority_ons_district"}, stg_la_code_map, {"stats19_code"}, "stg_la_code_map", JoinKind.LeftOuter),
+		    #"Expanded stg_la_code_map" = Table.ExpandTableColumn(#"Merged Queries", "stg_la_code_map", {"ons_code"}, {"ons_code"}),
+		    #"Added Custom2" = Table.AddColumn(#"Expanded stg_la_code_map", "area_code", each if [ons_code] = null then [local_authority_ons_district] else [ons_code]),
+		    #"Changed Type3" = Table.TransformColumnTypes(#"Added Custom2",{{"area_code", type text}}),
+		    #"Removed Columns" = Table.RemoveColumns(#"Changed Type3",{"ons_code"})
 		in
-		    #"Changed Type2"
+		    #"Removed Columns"
 	lineageTag: 1e21620d-45d1-4948-a384-7fe121964a5c
 	queryGroup: Staging
 
@@ -190,6 +195,33 @@ expression stg_road_user_group =
 		in
 		    #"Changed Type"
 	lineageTag: 9f9bfbbe-8004-4900-a867-8c9063887e3f
+	queryGroup: Staging
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+
+expression stg_population =
+		let
+		    Source = Excel.Workbook(File.Contents(RootFolder & "raw\ons\mye25tablesuk.xlsx"), null, true),
+		    Table7_Table = Source{[Item="Table7",Kind="Table"]}[Data]
+		in
+		    Table7_Table
+	lineageTag: c4934919-0f19-46b2-9e48-09614f737081
+	queryGroup: Staging
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+
+expression stg_la_code_map =
+		let
+		    Source = Csv.Document(File.Contents(RootFolder & "reference\la-code-map.csv"),[Delimiter=",", Columns=4, Encoding=65001, QuoteStyle=QuoteStyle.None]),
+		    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+		    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"stats19_code", type text}, {"ons_code", type text}, {"reason", type text}, {"evidence_url", type text}})
+		in
+		    #"Changed Type"
+	lineageTag: d5be1a65-d4f9-41cf-90c4-780e65365a45
 	queryGroup: Staging
 
 	annotation PBI_NavigationStepName = Navigation
