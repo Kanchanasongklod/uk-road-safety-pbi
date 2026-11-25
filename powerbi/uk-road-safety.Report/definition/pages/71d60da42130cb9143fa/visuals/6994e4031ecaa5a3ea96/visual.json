@@ -2,11 +2,11 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "6994e4031ecaa5a3ea96",
   "position": {
-    "x": 10.212765957446809,
+    "x": 10.926829268292684,
     "y": 0,
     "z": 0,
-    "height": 280.12158054711244,
-    "width": 551.48936170212767,
+    "height": 279.41463414634148,
+    "width": 1236.2926829268292,
     "tabOrder": 0
   },
   "visual": {
@@ -84,6 +84,104 @@
               },
               "queryRef": "_Measures.KSI per 100k Ratio to GB",
               "nativeQueryRef": "KSI per 100k Ratio to GB"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Casualties"
+                }
+              },
+              "queryRef": "_Measures.Casualties",
+              "nativeQueryRef": "Casualties"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Collisions"
+                }
+              },
+              "queryRef": "_Measures.Collisions",
+              "nativeQueryRef": "Collisions"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Killed"
+                }
+              },
+              "queryRef": "_Measures.Killed",
+              "nativeQueryRef": "Killed"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "KSI"
+                }
+              },
+              "queryRef": "_Measures.KSI",
+              "nativeQueryRef": "KSI"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "KSI (unadjusted)"
+                }
+              },
+              "queryRef": "_Measures.KSI (unadjusted)",
+              "nativeQueryRef": "KSI (unadjusted)"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Killed per 100 Casualties"
+                }
+              },
+              "queryRef": "_Measures.Killed per 100 Casualties",
+              "nativeQueryRef": "Killed per 100 Casualties"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "KSI per 100 Casualties"
+                }
+              },
+              "queryRef": "_Measures.KSI per 100 Casualties",
+              "nativeQueryRef": "KSI per 100 Casualties"
             }
           ]
         }
@@ -159,6 +257,104 @@
               }
             },
             "Property": "KSI per 100k Ratio to GB"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "df9548f78e314e733e11",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_Measures"
+              }
+            },
+            "Property": "Casualties"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "1c7900e815918fb34945",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_Measures"
+              }
+            },
+            "Property": "Collisions"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "6c953fc75a8f4d03dfbd",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_Measures"
+              }
+            },
+            "Property": "Killed"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "207fa13594ffcda31060",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_Measures"
+              }
+            },
+            "Property": "KSI"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "d1717d1e9389cd6f0cc7",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_Measures"
+              }
+            },
+            "Property": "KSI (unadjusted)"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "9a03d69272c89126e5f9",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_Measures"
+              }
+            },
+            "Property": "Killed per 100 Casualties"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "5c25c55611c8a4bfee97",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_Measures"
+              }
+            },
+            "Property": "KSI per 100 Casualties"
           }
         },
         "type": "Advanced"

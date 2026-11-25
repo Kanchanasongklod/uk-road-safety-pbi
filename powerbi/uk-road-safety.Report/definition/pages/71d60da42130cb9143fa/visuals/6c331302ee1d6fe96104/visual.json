@@ -84,6 +84,34 @@
               },
               "queryRef": "_Measures.KSI per 100k",
               "nativeQueryRef": "KSI per 100k"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "KSI per 100k GB"
+                }
+              },
+              "queryRef": "_Measures.KSI per 100k GB",
+              "nativeQueryRef": "KSI per 100k GB"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "KSI per 100k Ratio to GB"
+                }
+              },
+              "queryRef": "_Measures.KSI per 100k Ratio to GB",
+              "nativeQueryRef": "KSI per 100k Ratio to GB"
             }
           ]
         }
@@ -230,6 +258,34 @@
               }
             },
             "Property": "KSI per 100k"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "80ea4a5101ba60781dfc",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_Measures"
+              }
+            },
+            "Property": "KSI per 100k GB"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "2e711c5afd9a7c5d6fbd",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_Measures"
+              }
+            },
+            "Property": "KSI per 100k Ratio to GB"
           }
         },
         "type": "Advanced"
