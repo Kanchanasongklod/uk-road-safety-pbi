@@ -49,6 +49,58 @@ table _Measures
 		displayFolder: ความรุนแรง
 		lineageTag: db756679-484b-4e66-9ebe-787e362dfbdf
 
+	/// ประชากรกลางปีของพื้นที่และปีที่กรอง ส่งปีจาก dim_date ด้วย TREATAS
+	measure Population =
+			
+			CALCULATE (
+			    SUM ( fact_population[population] ),
+			    TREATAS ( VALUES ( dim_date[Year] ), fact_population[year] )
+			)
+		formatString: #,0
+		displayFolder: ต่อประชากร
+		lineageTag: c3a5070c-39db-4b89-bf6a-400efb521fa1
+
+	/// KSI ÷ Population × 100,000 ว่างเมื่อพื้นที่ไม่มีประชากร เช่น EHEATHROW
+	measure 'KSI per 100k' = DIVIDE ( [KSI], [Population] ) * 100000
+		formatString: 0.0
+		displayFolder: ต่อประชากร
+		lineageTag: cb7b2b69-00a8-4838-a99d-63227ef208d2
+
+	/// KSI per 100k ของทั้ง Great Britain ไม่ขึ้นกับตัวกรองพื้นที่ ใช้กับคอลัมน์ของ dim_area
+	measure 'KSI per 100k GB' = CALCULATE ( [KSI per 100k], REMOVEFILTERS ( dim_area ) )
+		formatString: 0.0
+		displayFolder: ต่อประชากร
+		lineageTag: a25ca096-df93-457b-b2b4-547f5a7e9e2c
+
+	/// KSI per 100k ของพื้นที่ ÷ ค่าของ Great Britain หน่วยเป็นเท่า
+	measure 'KSI per 100k Ratio to GB' = DIVIDE ( [KSI per 100k], [KSI per 100k GB] )
+		formatString: 0.00
+		displayFolder: ต่อประชากร
+		lineageTag: 65651feb-517a-46a6-92d7-b20ac5435d98
+
+	/// อันดับ district ตาม KSI per 100k (มากสุด = 1) เฉพาะพื้นที่ที่มีประชากรตั้งแต่ 20,000 คน
+	measure 'Area Rank' =
+			
+			IF (
+			    HASONEVALUE ( dim_area[Code] ) && [Population] >= 20000,
+			    RANKX ( FILTER ( ALL ( dim_area ), [Population] >= 20000 ), [KSI per 100k] )
+			)
+		formatString: 0
+		displayFolder: จัดอันดับ
+		lineageTag: 08647d57-ab40-4e23-bbe7-63049c6a8ca1
+
+	/// % of Casualties ของทั้ง Great Britain ไม่ขึ้นกับตัวกรองพื้นที่
+	measure '% of Casualties GB' = CALCULATE ( [% of Casualties], REMOVEFILTERS ( dim_area ) )
+		formatString: 0.0%;-0.0%;0.0%
+		displayFolder: สัดส่วน
+		lineageTag: caea69db-7624-4028-81e3-197541286231
+
+	/// % of Casualties ของพื้นที่ ลบค่าของ Great Britain หน่วยเป็นจุดร้อยละ
+	measure '% of Casualties Diff vs GB (pp)' = ( [% of Casualties] - [% of Casualties GB] ) * 100
+		formatString: 0.0
+		displayFolder: สัดส่วน
+		lineageTag: 045a6b84-efea-4241-889b-ccabb0b2f3ac
+
 	partition _Measures = m
 		mode: import
 		source =
