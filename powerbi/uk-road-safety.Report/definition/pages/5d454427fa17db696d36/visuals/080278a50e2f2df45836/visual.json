@@ -2,11 +2,11 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "080278a50e2f2df45836",
   "position": {
-    "x": 743.49753694581273,
+    "x": 605.71428571428578,
     "y": 0,
     "z": 2,
-    "height": 472.16748768472905,
-    "width": 666.35467980295562,
+    "height": 335.71428571428572,
+    "width": 577.14285714285722,
     "tabOrder": 2
   },
   "visual": {
@@ -87,6 +87,21 @@
         ],
         "isDefaultSort": true
       }
+    },
+    "objects": {
+      "labels": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ]
     },
     "drillFilterOtherVisuals": true
   },
