@@ -1,3 +1,23 @@
+## รายการ measure
+
+| Measure | สูตร | รูปแบบ | หน่วย | ความหมาย |
+| --- | --- | --- | --- | --- |
+| Collisions | `COUNTROWS ( fact_collision )` | จำนวนเต็ม | ครั้ง | จำนวนอุบัติเหตุ นับแถวใน fact_collision |
+| Casualties | `COUNTROWS ( fact_casualty )` | จำนวนเต็ม | คน | จำนวนผู้บาดเจ็บทุกระดับ นับแถวใน fact_casualty |
+| Killed | `CALCULATE ( COUNTROWS ( fact_casualty ), fact_casualty[casualty_severity] = "1" )` | จำนวนเต็ม | คน | จำนวนผู้เสียชีวิต นับแถวใน fact_casualty ที่ casualty_severity = 1 |
+| KSI | `[Killed] + SUM ( fact_casualty[casualty_adjusted_severity_serious] )` | ทศนิยม 1 ตำแหน่ง | คน | ผู้เสียชีวิตหรือบาดเจ็บสาหัส แบบปรับแก้ เท่ากับ Killed บวกผลรวม casualty_adjusted_severity_serious |
+| KSI (unadjusted) | `CALCULATE ( COUNTROWS ( fact_casualty ), fact_casualty[casualty_severity] IN { "1", "2" } )` | จำนวนเต็ม | คน | ผู้เสียชีวิตหรือบาดเจ็บสาหัส ตามที่ตำรวจบันทึก ไม่ปรับแก้ นับแถวที่ casualty_severity = 1 หรือ 2 |
+| KSI per 100 Casualties | `DIVIDE ( [KSI], [Casualties] ) * 100` | ทศนิยม 1 ตำแหน่ง | คนต่อผู้บาดเจ็บ 100 คน | KSI ต่อผู้บาดเจ็บ 100 คน เท่ากับ KSI ÷ Casualties × 100 |
+| Killed per 100 Casualties | `DIVIDE ( [Killed], [Casualties] ) * 100` | ทศนิยม 2 ตำแหน่ง | คนต่อผู้บาดเจ็บ 100 คน | ผู้เสียชีวิตต่อผู้บาดเจ็บ 100 คน เท่ากับ Killed ÷ Casualties × 100 |
+| % of Casualties | `DIVIDE ( [Casualties], CALCULATE ( [Casualties], REMOVEFILTERS ( lk_casualty_type ) ) )` | Percentage ทศนิยม 1 ตำแหน่ง | % | สัดส่วนผู้บาดเจ็บของกลุ่มผู้ใช้ถนน เท่ากับ Casualties ของกลุ่ม ÷ Casualties ทุกกลุ่มในปีและพื้นที่เดียวกัน ใช้คู่กับ road_user_group ใน lk_casualty_type |
+| % of Casualties GB | `CALCULATE ( [% of Casualties], REMOVEFILTERS ( dim_area ) )` | Percentage ทศนิยม 1 ตำแหน่ง | % | % of Casualties ของทั้ง Great Britain ไม่ขึ้นกับตัวกรองพื้นที่ |
+| % of Casualties Diff vs GB (pp) | `( [% of Casualties] - [% of Casualties GB] ) * 100` | ทศนิยม 1 ตำแหน่ง | จุดร้อยละ | % of Casualties ของพื้นที่ ลบค่าของ Great Britain |
+| Population | `CALCULATE ( SUM ( fact_population[population] ), TREATAS ( VALUES ( dim_date[Year] ), fact_population[year] ) )` | จำนวนเต็ม คั่นหลักพัน | คน | ประชากรกลางปีของพื้นที่และปีที่กรอง ส่งปีจาก dim_date ด้วย TREATAS |
+| KSI per 100k | `DIVIDE ( [KSI], [Population] ) * 100000` | ทศนิยม 1 ตำแหน่ง | คนต่อประชากร 100,000 คน | KSI ÷ Population × 100,000 ว่างเมื่อพื้นที่ไม่มีประชากร เช่น EHEATHROW |
+| KSI per 100k GB | `CALCULATE ( [KSI per 100k], REMOVEFILTERS ( dim_area ) )` | ทศนิยม 1 ตำแหน่ง | คนต่อประชากร 100,000 คน | KSI per 100k ของทั้ง Great Britain ไม่ขึ้นกับตัวกรองพื้นที่ ใช้กับคอลัมน์ของ dim_area |
+| KSI per 100k Ratio to GB | `DIVIDE ( [KSI per 100k], [KSI per 100k GB] )` | ทศนิยม 2 ตำแหน่ง | เท่า | KSI per 100k ของพื้นที่ ÷ ค่าของ Great Britain |
+| Area Rank | `IF ( HASONEVALUE ( dim_area[Code] ) && [Population] >= 20000, RANKX ( FILTER ( ALL ( dim_area ), [Population] >= 20000 ), [KSI per 100k] ) )` | จำนวนเต็ม | อันดับ | อันดับ district ตาม KSI per 100k (มากสุด = 1) เฉพาะพื้นที่ที่มีประชากรตั้งแต่ 20,000 คน |
+
 ## ตารางทดสอบ
 
 ทดสอบบนหน้า `test` ของรายงาน ทั้งแบบไม่กรอง และกรองปี กลุ่มผู้ใช้ถนน และพื้นที่
