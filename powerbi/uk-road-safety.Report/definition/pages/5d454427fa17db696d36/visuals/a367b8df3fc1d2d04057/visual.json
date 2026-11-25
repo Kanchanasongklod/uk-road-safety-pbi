@@ -4,10 +4,10 @@
   "position": {
     "x": 1182.8571428571429,
     "y": 0,
-    "z": 6,
+    "z": 6000,
     "height": 251.42857142857144,
     "width": 512.85714285714289,
-    "tabOrder": 6
+    "tabOrder": 6000
   },
   "visual": {
     "visualType": "tableEx",
@@ -96,62 +96,6 @@
   },
   "filterConfig": {
     "filters": [
-      {
-        "name": "5155a0023f3e07f4c7a4",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "fact_collision"
-              }
-            },
-            "Property": "time_band"
-          }
-        },
-        "type": "Categorical"
-      },
-      {
-        "name": "d4471ef3254bb30027d3",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "_Measures"
-              }
-            },
-            "Property": "Casualties"
-          }
-        },
-        "type": "Advanced"
-      },
-      {
-        "name": "3ca9bd4e02e5433fc4c9",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "_Measures"
-              }
-            },
-            "Property": "KSI per 100 Casualties"
-          }
-        },
-        "type": "Advanced"
-      },
-      {
-        "name": "846fbf87aa0a9935c790",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "_Measures"
-              }
-            },
-            "Property": "Killed per 100 Casualties"
-          }
-        },
-        "type": "Advanced"
-      },
       {
         "name": "7ef70920f7134ffba3e1",
         "field": {

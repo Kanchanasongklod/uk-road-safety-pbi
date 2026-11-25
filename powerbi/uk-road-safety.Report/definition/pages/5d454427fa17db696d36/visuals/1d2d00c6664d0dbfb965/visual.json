@@ -4,10 +4,10 @@
   "position": {
     "x": 0,
     "y": 665.71428571428578,
-    "z": 4,
+    "z": 4000,
     "height": 368.57142857142861,
     "width": 987.14285714285722,
-    "tabOrder": 4
+    "tabOrder": 4000
   },
   "visual": {
     "visualType": "pivotTable",
@@ -150,48 +150,6 @@
   },
   "filterConfig": {
     "filters": [
-      {
-        "name": "dea5e6182014418d395b",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "dim_area"
-              }
-            },
-            "Property": "Name"
-          }
-        },
-        "type": "Categorical"
-      },
-      {
-        "name": "7d10aaea9d7b42024348",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "lk_casualty_type"
-              }
-            },
-            "Property": "road_user_group"
-          }
-        },
-        "type": "Categorical"
-      },
-      {
-        "name": "171b886ea415909ce4fb",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "_Measures"
-              }
-            },
-            "Property": "% of Casualties Diff vs GB (pp)"
-          }
-        },
-        "type": "Advanced"
-      },
       {
         "name": "c2d4b75c0252f66b3a82",
         "field": {

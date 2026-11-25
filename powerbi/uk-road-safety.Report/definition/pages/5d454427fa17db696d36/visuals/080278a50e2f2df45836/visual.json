@@ -4,10 +4,10 @@
   "position": {
     "x": 605.71428571428578,
     "y": 0,
-    "z": 2,
+    "z": 2000,
     "height": 335.71428571428572,
     "width": 577.14285714285722,
-    "tabOrder": 2
+    "tabOrder": 2000
   },
   "visual": {
     "visualType": "clusteredColumnChart",
@@ -104,51 +104,5 @@
       ]
     },
     "drillFilterOtherVisuals": true
-  },
-  "filterConfig": {
-    "filters": [
-      {
-        "name": "b1b3975992d39d647e35",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "_Measures"
-              }
-            },
-            "Property": "KSI"
-          }
-        },
-        "type": "Advanced"
-      },
-      {
-        "name": "66b5f703795a7416da97",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "dim_date"
-              }
-            },
-            "Property": "Year"
-          }
-        },
-        "type": "Advanced"
-      },
-      {
-        "name": "20a627657637cf522904",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "fact_collision"
-              }
-            },
-            "Property": "time_band"
-          }
-        },
-        "type": "Categorical"
-      }
-    ]
   }
 }

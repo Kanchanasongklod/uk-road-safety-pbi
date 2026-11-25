@@ -4,10 +4,10 @@
   "position": {
     "x": 10.926829268292684,
     "y": 621.26829268292681,
-    "z": 2,
+    "z": 2000,
     "height": 363.70731707317071,
     "width": 816.390243902439,
-    "tabOrder": 2
+    "tabOrder": 2000
   },
   "visual": {
     "visualType": "tableEx",
@@ -79,62 +79,6 @@
   },
   "filterConfig": {
     "filters": [
-      {
-        "name": "2b2dab968ac2bf041720",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "lk_casualty_type"
-              }
-            },
-            "Property": "road_user_group"
-          }
-        },
-        "type": "Categorical"
-      },
-      {
-        "name": "9acf0a5be6cb1c192568",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "_Measures"
-              }
-            },
-            "Property": "% of Casualties"
-          }
-        },
-        "type": "Advanced"
-      },
-      {
-        "name": "8604406cdd2f3a4d6a86",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "_Measures"
-              }
-            },
-            "Property": "% of Casualties GB"
-          }
-        },
-        "type": "Advanced"
-      },
-      {
-        "name": "e662dc11088f55c642e0",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "_Measures"
-              }
-            },
-            "Property": "% of Casualties Diff vs GB (pp)"
-          }
-        },
-        "type": "Advanced"
-      },
       {
         "name": "32fd14af4dd54c8dd0ef",
         "field": {

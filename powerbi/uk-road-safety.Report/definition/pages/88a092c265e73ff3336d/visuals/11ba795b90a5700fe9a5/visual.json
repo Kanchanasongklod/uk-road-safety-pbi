@@ -218,62 +218,6 @@
   "filterConfig": {
     "filters": [
       {
-        "name": "d8aefe46c937a1ae7184",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "fact_collision"
-              }
-            },
-            "Property": "speed_limit"
-          }
-        },
-        "type": "Categorical"
-      },
-      {
-        "name": "8a005af34d1a26bc3094",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "_Measures"
-              }
-            },
-            "Property": "Casualties"
-          }
-        },
-        "type": "Advanced"
-      },
-      {
-        "name": "dafed72c050e338b0637",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "_Measures"
-              }
-            },
-            "Property": "KSI per 100 Casualties"
-          }
-        },
-        "type": "Advanced"
-      },
-      {
-        "name": "12b0e6cebe97e0496b53",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "_Measures"
-              }
-            },
-            "Property": "Killed per 100 Casualties"
-          }
-        },
-        "type": "Advanced"
-      },
-      {
         "name": "8fd5e82b1e2f40073947",
         "field": {
           "Column": {

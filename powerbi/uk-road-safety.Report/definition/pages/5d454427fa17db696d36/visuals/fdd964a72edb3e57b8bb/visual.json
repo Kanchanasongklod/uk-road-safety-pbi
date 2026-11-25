@@ -4,10 +4,10 @@
   "position": {
     "x": 987.14285714285722,
     "y": 665.71428571428578,
-    "z": 5,
+    "z": 5000,
     "height": 367.5,
     "width": 932.5,
-    "tabOrder": 5
+    "tabOrder": 5000
   },
   "visual": {
     "visualType": "pivotTable",
@@ -205,48 +205,6 @@
           ]
         },
         "howCreated": "User"
-      },
-      {
-        "name": "1ed1b3402eda1df9d73d",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "dim_area"
-              }
-            },
-            "Property": "Name"
-          }
-        },
-        "type": "Categorical"
-      },
-      {
-        "name": "585a97cbc33168ef0e5a",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "lk_casualty_type"
-              }
-            },
-            "Property": "road_user_group"
-          }
-        },
-        "type": "Categorical"
-      },
-      {
-        "name": "d716ff9721943621c308",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "_Measures"
-              }
-            },
-            "Property": "Casualties"
-          }
-        },
-        "type": "Advanced"
       }
     ]
   }

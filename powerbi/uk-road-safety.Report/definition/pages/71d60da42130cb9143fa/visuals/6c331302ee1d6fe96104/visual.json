@@ -4,10 +4,10 @@
   "position": {
     "x": 10.926829268292684,
     "y": 290.34146341463412,
-    "z": 1,
+    "z": 1000,
     "height": 321.5609756097561,
     "width": 816.390243902439,
-    "tabOrder": 1
+    "tabOrder": 1000
   },
   "visual": {
     "visualType": "tableEx",
@@ -191,104 +191,6 @@
           ]
         },
         "howCreated": "User"
-      },
-      {
-        "name": "b326c1260eb69ea3753a",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "_Measures"
-              }
-            },
-            "Property": "Area Rank"
-          }
-        },
-        "type": "Advanced"
-      },
-      {
-        "name": "9475a1c1380f0eb0fb09",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "dim_area"
-              }
-            },
-            "Property": "Name"
-          }
-        },
-        "type": "Categorical"
-      },
-      {
-        "name": "611ea79824787c8ac82e",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "_Measures"
-              }
-            },
-            "Property": "Population"
-          }
-        },
-        "type": "Advanced"
-      },
-      {
-        "name": "37c76196a7a6a04a2c29",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "_Measures"
-              }
-            },
-            "Property": "KSI"
-          }
-        },
-        "type": "Advanced"
-      },
-      {
-        "name": "1db9a751cafd79770537",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "_Measures"
-              }
-            },
-            "Property": "KSI per 100k"
-          }
-        },
-        "type": "Advanced"
-      },
-      {
-        "name": "80ea4a5101ba60781dfc",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "_Measures"
-              }
-            },
-            "Property": "KSI per 100k GB"
-          }
-        },
-        "type": "Advanced"
-      },
-      {
-        "name": "2e711c5afd9a7c5d6fbd",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "_Measures"
-              }
-            },
-            "Property": "KSI per 100k Ratio to GB"
-          }
-        },
-        "type": "Advanced"
       }
     ]
   }
