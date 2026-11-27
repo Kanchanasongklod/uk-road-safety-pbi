@@ -12,6 +12,7 @@
 | % of Casualties | `DIVIDE ( [Casualties], CALCULATE ( [Casualties], REMOVEFILTERS ( lk_casualty_type ) ) )` | Percentage ทศนิยม 1 ตำแหน่ง | % | สัดส่วนผู้บาดเจ็บของกลุ่มผู้ใช้ถนน เท่ากับ Casualties ของกลุ่ม ÷ Casualties ทุกกลุ่มในปีและพื้นที่เดียวกัน ใช้คู่กับ road_user_group ใน lk_casualty_type |
 | % of Casualties GB | `CALCULATE ( [% of Casualties], REMOVEFILTERS ( dim_area ) )` | Percentage ทศนิยม 1 ตำแหน่ง | % | % of Casualties ของทั้ง Great Britain ไม่ขึ้นกับตัวกรองพื้นที่ |
 | % of Casualties Diff vs GB (pp) | `( [% of Casualties] - [% of Casualties GB] ) * 100` | ทศนิยม 1 ตำแหน่ง | จุดร้อยละ | % of Casualties ของพื้นที่ ลบค่าของ Great Britain |
+| % Injury-based | `DIVIDE ( CALCULATE ( [Casualties], fact_casualty[casualty_injury_based] = "1" ), [Casualties] )` | Percentage ทศนิยม 1 ตำแหน่ง | % | สัดส่วนผู้บาดเจ็บที่ตำรวจบันทึกความรุนแรงด้วยระบบตามการบาดเจ็บ (IBRS) เท่ากับ Casualties ที่ casualty_injury_based = 1 ÷ Casualties ว่างเมื่อไม่มีผู้บาดเจ็บที่เป็น 1 (อ่านเป็น 0%) ไม่ใช้กับตารางที่แยกตาม casualty_injury_based เพราะ CALCULATE แทนตัวกรองของคอลัมน์นั้น |
 | Population | `CALCULATE ( SUM ( fact_population[population] ), TREATAS ( VALUES ( dim_date[Year] ), fact_population[year] ) )` | จำนวนเต็ม คั่นหลักพัน | คน | ประชากรกลางปีของพื้นที่และปีที่กรอง ส่งปีจาก dim_date ด้วย TREATAS |
 | KSI per 100k | `DIVIDE ( [KSI], [Population] ) * 100000` | ทศนิยม 1 ตำแหน่ง | คนต่อประชากร 100,000 คน | KSI ÷ Population × 100,000 ว่างเมื่อพื้นที่ไม่มีประชากร เช่น EHEATHROW |
 | KSI per 100k GB | `CALCULATE ( [KSI per 100k], REMOVEFILTERS ( dim_area ) )` | ทศนิยม 1 ตำแหน่ง | คนต่อประชากร 100,000 คน | KSI per 100k ของทั้ง Great Britain ไม่ขึ้นกับตัวกรองพื้นที่ ใช้กับคอลัมน์ของ dim_area |
@@ -36,6 +37,7 @@
 | % of Casualties ปี 2025 กรอง จักรยาน | 16,042 ÷ 127,883 = 12.5% | 12.5% |
 | % of Casualties GB ปี 2025 กรอง จักรยาน ไม่กรองพื้นที่ | เท่ากับแถวก่อนหน้า | 12.5% |
 | % of Casualties Diff vs GB (pp) ปี 2025 ไม่กรองพื้นที่ | 0.0 ทุกกลุ่ม | 0.0 ทุกกลุ่ม |
+| % Injury-based ปี 2025 ไม่กรองพื้นที่ (หน้า analysis 3) | 110,489 ÷ 127,883 = 86.4% | 86.4% |
 | KSI ปี 2025 กรอง Wiltshire | 380.1 | 380.1 |
 | Population ปี 2025 ไม่กรองพื้นที่ | 67,555,493 | 67,555,493 |
 | KSI per 100k ปี 2025 ไม่กรองพื้นที่ | 44.3 | 44.3 |

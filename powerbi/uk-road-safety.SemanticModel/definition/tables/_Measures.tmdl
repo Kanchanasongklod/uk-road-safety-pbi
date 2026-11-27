@@ -101,6 +101,17 @@ table _Measures
 		displayFolder: สัดส่วน
 		lineageTag: 045a6b84-efea-4241-889b-ccabb0b2f3ac
 
+	/// สัดส่วนผู้บาดเจ็บที่ตำรวจบันทึกความรุนแรงด้วยระบบตามการบาดเจ็บ (IBRS) เท่ากับ Casualties ที่ casualty_injury_based = 1 ÷ Casualties
+	measure '% Injury-based' =
+			
+			DIVIDE (
+			    CALCULATE ( [Casualties], fact_casualty[casualty_injury_based] = "1" ),
+			    [Casualties]
+			)
+		formatString: 0.0%;-0.0%;0.0%
+		displayFolder: สัดส่วน
+		lineageTag: c397c488-52ee-4edd-9a17-0d57e26051aa
+
 	partition _Measures = m
 		mode: import
 		source =

@@ -19,6 +19,7 @@
 | fact_casualty | casualty_severity | Text | รหัสระดับความรุนแรง ชื่ออยู่ใน lk_casualty_severity | casualty CSV | 3 |
 | fact_casualty | casualty_type | Text | รหัสประเภทผู้บาดเจ็บ ชื่อและกลุ่มผู้ใช้ถนนอยู่ใน lk_casualty_type | casualty CSV | 9 |
 | fact_casualty | casualty_adjusted_severity_serious | Decimal number | ความน่าจะเป็นที่ผู้บาดเจ็บคนนี้จะเป็น "สาหัส" ตามการปรับแก้ของ DfT (ผู้เสียชีวิต = 0) คู่มือข้อมูลเขียนชื่อคอลัมน์นี้ว่า casualty_adjusted_serious | casualty CSV คอลัมน์ชื่อเดียวกัน | 0.05441 |
+| fact_casualty | casualty_injury_based | Text | 1 = ตำรวจบันทึกความรุนแรงของผู้บาดเจ็บคนนี้ด้วยระบบตามการบาดเจ็บ (IBRS) 0 = ไม่ได้บันทึกด้วย IBRS ปี 2025 มีแค่ค่า 0 กับ 1 | casualty CSV | 1 |
 | fact_population | Code | Text | รหัสพื้นที่ ONS | mye25tablesuk.xlsx ตาราง Table7 | S12000030 |
 | fact_population | year | Whole number | ปีของประมาณการประชากรกลางปี | ชื่อคอลัมน์ Mid-2024 และ Mid-2025 ใน Table7 | 2024 |
 | fact_population | population | Whole number | ประชากรประมาณการกลางปีของพื้นที่ | Table7 | 94620 |

@@ -101,8 +101,8 @@ expression stg_casualty =
 		    #"Renamed Columns1" = Table.RenameColumns(#"Invoke Custom Function1", {"Name", "Source.Name"}),
 		    #"Removed Other Columns1" = Table.SelectColumns(#"Renamed Columns1", {"Source.Name", "Transform File (2)"}),
 		    #"Expanded Table Column1" = Table.ExpandTableColumn(#"Removed Other Columns1", "Transform File (2)", Table.ColumnNames(#"Transform File (2)"(#"Sample File (2)"))),
-		    #"Removed Other Columns" = Table.SelectColumns(#"Expanded Table Column1",{"collision_index", "collision_year", "casualty_severity", "casualty_type", "casualty_adjusted_severity_serious"}),
-		    #"Changed Type" = Table.TransformColumnTypes(#"Removed Other Columns",{{"collision_index", type text}, {"collision_year", Int64.Type}, {"casualty_adjusted_severity_serious", type number}, {"casualty_severity", type text}, {"casualty_type", type text}})
+		    #"Removed Other Columns" = Table.SelectColumns(#"Expanded Table Column1",{"collision_index", "collision_year", "casualty_severity", "casualty_type", "casualty_injury_based", "casualty_adjusted_severity_serious"}),
+		    #"Changed Type" = Table.TransformColumnTypes(#"Removed Other Columns",{{"collision_index", type text}, {"collision_year", Int64.Type}, {"casualty_adjusted_severity_serious", type number}, {"casualty_severity", type text}, {"casualty_type", type text}, {"casualty_injury_based", type text}})
 		in
 		    #"Changed Type"
 	lineageTag: 47ddcb0c-66de-41d2-aca9-3e544e07bbd3
