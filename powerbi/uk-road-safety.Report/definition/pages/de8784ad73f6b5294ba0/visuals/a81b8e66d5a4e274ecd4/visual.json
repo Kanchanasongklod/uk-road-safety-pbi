@@ -1,0 +1,33 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "a81b8e66d5a4e274ecd4",
+  "position": {
+    "x": 1294.1379310344828,
+    "y": 316.55172413793105,
+    "z": 5,
+    "height": 524.039408866995,
+    "width": 579.90147783251234,
+    "tabOrder": 5
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "หมายเหตุ: ข้อจำกัด 3, 7, 10, 11 · อัตราของ Barnsley และ Sheffield เป็นค่าประมาณ"
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

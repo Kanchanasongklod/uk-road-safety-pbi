@@ -1,0 +1,56 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "cb6006192a97659feed3",
+  "position": {
+    "x": 1453.7438423645319,
+    "y": 83.793103448275858,
+    "z": 3,
+    "height": 179.55665024630542,
+    "width": 420.29556650246303,
+    "tabOrder": 3
+  },
+  "visual": {
+    "visualType": "cardVisual",
+    "query": {
+      "queryState": {
+        "Data": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "KSI per 100k GB"
+                }
+              },
+              "queryRef": "_Measures.KSI per 100k GB",
+              "nativeQueryRef": "KSI per 100k GB"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "5ea9c7eed8b8206f3a0b",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_Measures"
+              }
+            },
+            "Property": "KSI per 100k GB"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
+  }
+}
