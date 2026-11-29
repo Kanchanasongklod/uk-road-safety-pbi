@@ -4,10 +4,10 @@
   "position": {
     "x": 960.78112286411715,
     "y": 0,
-    "z": 1,
+    "z": 1000,
     "height": 159.02735562310031,
     "width": 269.90881458966567,
-    "tabOrder": 1
+    "tabOrder": 1000
   },
   "visual": {
     "visualType": "tableEx",
@@ -51,34 +51,6 @@
   },
   "filterConfig": {
     "filters": [
-      {
-        "name": "b41b1a244cd8a422b4a4",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "fact_casualty"
-              }
-            },
-            "Property": "casualty_injury_based"
-          }
-        },
-        "type": "Categorical"
-      },
-      {
-        "name": "1c5f81e50e81a8df282c",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "_Measures"
-              }
-            },
-            "Property": "Casualties"
-          }
-        },
-        "type": "Advanced"
-      },
       {
         "name": "92c7a87010bc3d854d3c",
         "field": {

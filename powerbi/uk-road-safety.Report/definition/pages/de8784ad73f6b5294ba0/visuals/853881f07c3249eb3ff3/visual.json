@@ -4,10 +4,10 @@
   "position": {
     "x": 973.5960591133005,
     "y": 83.793103448275858,
-    "z": 2,
+    "z": 2000,
     "height": 179.55665024630542,
     "width": 388.37438423645318,
-    "tabOrder": 2
+    "tabOrder": 2000
   },
   "visual": {
     "visualType": "cardVisual",
@@ -34,23 +34,5 @@
       }
     },
     "drillFilterOtherVisuals": true
-  },
-  "filterConfig": {
-    "filters": [
-      {
-        "name": "e9fe12de1fb143334f8e",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "_Measures"
-              }
-            },
-            "Property": "Casualties"
-          }
-        },
-        "type": "Advanced"
-      }
-    ]
   }
 }
