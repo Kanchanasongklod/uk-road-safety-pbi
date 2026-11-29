@@ -280,48 +280,6 @@
           ]
         },
         "howCreated": "User"
-      },
-      {
-        "name": "235400971839605a29a7",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "lk_casualty_type"
-              }
-            },
-            "Property": "road_user_group"
-          }
-        },
-        "type": "Categorical"
-      },
-      {
-        "name": "ab25fa408769ce253809",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "dim_area"
-              }
-            },
-            "Property": "Name"
-          }
-        },
-        "type": "Categorical"
-      },
-      {
-        "name": "db0d0627224c658e2f34",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "_Measures"
-              }
-            },
-            "Property": "% of Casualties Diff vs GB (pp)"
-          }
-        },
-        "type": "Advanced"
       }
     ]
   }

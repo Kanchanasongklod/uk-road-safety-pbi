@@ -2,11 +2,11 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "4372e8fb025989a77fe2",
   "position": {
-    "x": 35.364543361473523,
-    "y": 44.2056792018419,
+    "x": 35.911330049261082,
+    "y": 43.891625615763544,
     "z": 0,
-    "height": 990.20721412125874,
-    "width": 763.2847275518036,
+    "height": 990.88669950738915,
+    "width": 754.13793103448268,
     "tabOrder": 0
   },
   "visual": {
@@ -255,20 +255,6 @@
         "howCreated": "User"
       },
       {
-        "name": "ea6e9c627ae35dbf81d7",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "fact_collision"
-              }
-            },
-            "Property": "speed_limit"
-          }
-        },
-        "type": "Categorical"
-      },
-      {
         "name": "0dada90645cc3d46e5a6",
         "field": {
           "Column": {
@@ -411,48 +397,6 @@
             }
           ]
         }
-      },
-      {
-        "name": "fb40ce1ce0148472da51",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "_Measures"
-              }
-            },
-            "Property": "Casualties"
-          }
-        },
-        "type": "Advanced"
-      },
-      {
-        "name": "24f16e1c05fdeed8f08f",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "_Measures"
-              }
-            },
-            "Property": "KSI per 100 Casualties"
-          }
-        },
-        "type": "Advanced"
-      },
-      {
-        "name": "d22cfdaa53237ac9b3cf",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "_Measures"
-              }
-            },
-            "Property": "Killed per 100 Casualties"
-          }
-        },
-        "type": "Advanced"
       }
     ]
   }
