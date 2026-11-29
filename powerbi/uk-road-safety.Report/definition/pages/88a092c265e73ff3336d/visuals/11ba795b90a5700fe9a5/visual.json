@@ -270,6 +270,90 @@
           ]
         },
         "howCreated": "User"
+      },
+      {
+        "name": "539f6e5b5dea757e0234",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "lk_urban_or_rural_area"
+              }
+            },
+            "Property": "label"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "e6ed925520684850d196",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "fact_collision"
+              }
+            },
+            "Property": "speed_limit"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "680c1c18c6b4fc9db708",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "lk_road_type"
+              }
+            },
+            "Property": "label"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "7187f9195d4303a600bd",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_Measures"
+              }
+            },
+            "Property": "Casualties"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "4fefac0f95858d6c1a31",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_Measures"
+              }
+            },
+            "Property": "KSI per 100 Casualties"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "9a8c99ce7e732d92bd3a",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_Measures"
+              }
+            },
+            "Property": "Killed per 100 Casualties"
+          }
+        },
+        "type": "Advanced"
       }
     ]
   }

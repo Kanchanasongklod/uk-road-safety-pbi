@@ -1,0 +1,33 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "621fea731e5fe479bb02",
+  "position": {
+    "x": 807.33990147783243,
+    "y": 43.891625615763544,
+    "z": 1,
+    "height": 134.33497536945814,
+    "width": 927.04433497536945,
+    "tabOrder": 1
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "หมายเหตุ: ข้อจำกัด 3, 8, 11, 12 · ไม่แสดงช่อง Unknown และ Unallocated ที่มีผู้บาดเจ็บไม่เกิน 19 คนต่อช่อง · ช่องที่มีผู้บาดเจ็บน้อย อัตราแกว่งง่าย ให้ดูคอลัมน์ Casualties ประกอบ"
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}
