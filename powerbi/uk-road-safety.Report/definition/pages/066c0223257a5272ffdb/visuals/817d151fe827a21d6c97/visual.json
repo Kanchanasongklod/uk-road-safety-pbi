@@ -1,0 +1,82 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "817d151fe827a21d6c97",
+  "position": {
+    "x": 1648.8718342287032,
+    "y": 556.991557943208,
+    "z": 5,
+    "height": 380.16884113584041,
+    "width": 250.49884881043747,
+    "tabOrder": 5
+  },
+  "visual": {
+    "visualType": "slicer",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "lk_casualty_type"
+                    }
+                  },
+                  "Property": "road_user_group"
+                }
+              },
+              "queryRef": "lk_casualty_type.road_user_group",
+              "nativeQueryRef": "road_user_group",
+              "active": true
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "data": [
+        {
+          "properties": {
+            "mode": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Basic'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "general": [
+        {
+          "properties": {}
+        }
+      ]
+    },
+    "syncGroup": {
+      "groupName": "road_user_group",
+      "fieldChanges": true,
+      "filterChanges": true
+    },
+    "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "f93d3b74bb06ed95f386",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "lk_casualty_type"
+              }
+            },
+            "Property": "road_user_group"
+          }
+        },
+        "type": "Categorical"
+      }
+    ]
+  }
+}

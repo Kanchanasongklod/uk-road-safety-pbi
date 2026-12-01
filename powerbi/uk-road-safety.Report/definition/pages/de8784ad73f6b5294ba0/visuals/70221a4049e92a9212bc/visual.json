@@ -32,6 +32,52 @@
             }
           ]
         },
+        "Tooltips": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "KSI"
+                }
+              },
+              "queryRef": "_Measures.KSI",
+              "nativeQueryRef": "KSI"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Population"
+                }
+              },
+              "queryRef": "_Measures.Population",
+              "nativeQueryRef": "Population"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "% Injury-based"
+                }
+              },
+              "queryRef": "_Measures.% Injury-based",
+              "nativeQueryRef": "% Injury-based"
+            }
+          ]
+        },
         "Y": {
           "projections": [
             {
@@ -208,6 +254,76 @@
           ]
         },
         "howCreated": "User"
+      },
+      {
+        "name": "6638f46b6a1357899963",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "dim_area"
+              }
+            },
+            "Property": "Name"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "f703f8eb4636040bd1be",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_Measures"
+              }
+            },
+            "Property": "KSI per 100k"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "0f90a5d9003eb15a63dc",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_Measures"
+              }
+            },
+            "Property": "KSI"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "a0e03d73970b95d2d247",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_Measures"
+              }
+            },
+            "Property": "Population"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "a6cf1a926ec9b3f9380c",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_Measures"
+              }
+            },
+            "Property": "% Injury-based"
+          }
+        },
+        "type": "Advanced"
       }
     ]
   }

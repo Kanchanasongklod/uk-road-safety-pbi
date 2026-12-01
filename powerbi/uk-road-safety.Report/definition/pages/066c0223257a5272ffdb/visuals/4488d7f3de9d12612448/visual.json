@@ -32,6 +32,24 @@
             }
           ]
         },
+        "Tooltips": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Casualties"
+                }
+              },
+              "queryRef": "_Measures.Casualties",
+              "nativeQueryRef": "Casualties"
+            }
+          ]
+        },
         "Y": {
           "projections": [
             {
@@ -155,6 +173,20 @@
               }
             },
             "Property": "KSI per 100 Casualties"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "de0d98c85e82ca296f8f",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_Measures"
+              }
+            },
+            "Property": "Casualties"
           }
         },
         "type": "Advanced"

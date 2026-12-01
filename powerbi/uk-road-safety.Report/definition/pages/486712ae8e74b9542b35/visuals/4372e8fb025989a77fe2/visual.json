@@ -2,11 +2,11 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "4372e8fb025989a77fe2",
   "position": {
-    "x": 35.911330049261082,
-    "y": 43.891625615763544,
+    "x": 36.474164133738604,
+    "y": 70.030395136778111,
     "z": 0,
-    "height": 990.88669950738915,
-    "width": 754.13793103448268,
+    "height": 964.37689969604867,
+    "width": 754.28571428571422,
     "tabOrder": 0
   },
   "visual": {
@@ -397,6 +397,96 @@
             }
           ]
         }
+      },
+      {
+        "name": "c3bcc34f256997f7d934",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "fact_collision"
+              }
+            },
+            "Property": "speed_limit"
+          }
+        },
+        "type": "Categorical"
+      },
+      {
+        "name": "3d4e5d82b1374492c428",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_Measures"
+              }
+            },
+            "Property": "Casualties"
+          }
+        },
+        "type": "Advanced",
+        "filter": {
+          "Version": 2,
+          "From": [
+            {
+              "Name": "_",
+              "Entity": "_Measures",
+              "Type": 0
+            }
+          ],
+          "Where": [
+            {
+              "Condition": {
+                "Comparison": {
+                  "ComparisonKind": 2,
+                  "Left": {
+                    "Measure": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Source": "_"
+                        }
+                      },
+                      "Property": "Casualties"
+                    }
+                  },
+                  "Right": {
+                    "Literal": {
+                      "Value": "20L"
+                    }
+                  }
+                }
+              }
+            }
+          ]
+        }
+      },
+      {
+        "name": "c69d6d42507f27fb28a9",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_Measures"
+              }
+            },
+            "Property": "KSI per 100 Casualties"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "72f9b31eae6d412bfe23",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_Measures"
+              }
+            },
+            "Property": "Killed per 100 Casualties"
+          }
+        },
+        "type": "Advanced"
       }
     ]
   }

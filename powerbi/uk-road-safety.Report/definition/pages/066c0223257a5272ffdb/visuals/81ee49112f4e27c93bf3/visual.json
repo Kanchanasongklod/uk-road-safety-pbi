@@ -2,11 +2,11 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "81ee49112f4e27c93bf3",
   "position": {
-    "x": 960,
-    "y": 557,
+    "x": 960.73676132003072,
+    "y": 556.991557943208,
     "z": 3,
-    "height": 489,
-    "width": 928,
+    "height": 489.20951650038376,
+    "width": 666.03223330775143,
     "tabOrder": 3
   },
   "visual": {
@@ -19,7 +19,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "หมายเหตุ: ข้อจำกัด 3, 4, 9, 11, 13 · ไม่แสดงสภาพแสงที่ไม่ทราบ (ผู้บาดเจ็บ 21 คน)"
+                    "value": "หมายเหตุ: ข้อจำกัด 3, 4, 8, 9, 11, 13 · ไม่แสดงสภาพแสงที่ไม่ทราบ (ผู้บาดเจ็บ 21 คน)"
                   }
                 ]
               }

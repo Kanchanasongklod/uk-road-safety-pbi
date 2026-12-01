@@ -32,6 +32,24 @@
             }
           ]
         },
+        "Tooltips": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Casualties"
+                }
+              },
+              "queryRef": "_Measures.Casualties",
+              "nativeQueryRef": "Casualties"
+            }
+          ]
+        },
         "Y": {
           "projections": [
             {
@@ -214,6 +232,20 @@
               }
             },
             "Property": "Killed per 100 Casualties"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "d689010791b635e0acfa",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_Measures"
+              }
+            },
+            "Property": "Casualties"
           }
         },
         "type": "Advanced"
