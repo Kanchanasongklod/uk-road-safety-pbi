@@ -7,7 +7,7 @@
     "z": 2000,
     "height": 182,
     "width": 396,
-    "tabOrder": 2000
+    "tabOrder": 5125
   },
   "visual": {
     "visualType": "cardVisual",
@@ -47,6 +47,21 @@
           },
           "selector": {
             "metadata": "_Measures.Casualties"
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "general": [
+        {
+          "properties": {
+            "altText": {
+              "expr": {
+                "Literal": {
+                  "Value": "'ปี 2025 ทั้ง Great Britain มีผู้บาดเจ็บทุกระดับ 127,883 คน รวมผู้เสียชีวิต'"
+                }
+              }
+            }
           }
         }
       ]

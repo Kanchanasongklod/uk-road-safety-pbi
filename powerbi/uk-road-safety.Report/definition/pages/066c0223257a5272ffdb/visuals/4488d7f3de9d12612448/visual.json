@@ -7,7 +7,7 @@
     "z": 0,
     "height": 435,
     "width": 780,
-    "tabOrder": 0
+    "tabOrder": 4000
   },
   "visual": {
     "visualType": "clusteredBarChart",
@@ -167,6 +167,19 @@
               "expr": {
                 "Literal": {
                   "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "general": [
+        {
+          "properties": {
+            "altText": {
+              "expr": {
+                "Literal": {
+                  "Value": "'ทุกกลุ่มผู้ใช้ถนน ปี 2025 ช่วง 00-06 มี KSI ต่อผู้บาดเจ็บ 100 คนสูงสุด 28.3 จากผู้บาดเจ็บ 9,402 คน ส่วนช่วง 07-09 ต่ำสุด 20.4 จาก 18,512 คน'"
                 }
               }
             }

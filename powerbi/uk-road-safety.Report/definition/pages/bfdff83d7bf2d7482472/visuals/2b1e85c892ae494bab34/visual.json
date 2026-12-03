@@ -7,7 +7,7 @@
     "z": 4000,
     "height": 63.8423645320197,
     "width": 1824,
-    "tabOrder": 3000
+    "tabOrder": 3875
   },
   "visual": {
     "visualType": "textbox",
@@ -28,6 +28,21 @@
                 ]
               }
             ]
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "general": [
+        {
+          "properties": {
+            "altText": {
+              "expr": {
+                "Literal": {
+                  "Value": "'ปี 2025 สัดส่วนผู้บาดเจ็บที่เป็นนักปั่นจักรยานใน Westminster และ Kensington and Chelsea สูงกว่าทั้ง Great Britain 24.5 และ 24.9 จุดร้อยละ ตามลำดับ'"
+                }
+              }
+            }
           }
         }
       ]

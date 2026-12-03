@@ -32,6 +32,21 @@
         }
       ]
     },
+    "visualContainerObjects": {
+      "general": [
+        {
+          "properties": {
+            "altText": {
+              "expr": {
+                "Literal": {
+                  "Value": "'ปี 2025 ถนนชนบทที่จำกัดความเร็ว 60 mph แบบ Single carriageway มี KSI 31.9 ต่อผู้บาดเจ็บ 100 คน สูงที่สุดในตาราง (ทุกกลุ่มผู้ใช้ถนน)'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
     "drillFilterOtherVisuals": true
   }
 }

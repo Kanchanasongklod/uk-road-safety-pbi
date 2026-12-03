@@ -71,6 +71,21 @@
         }
       ]
     },
+    "visualContainerObjects": {
+      "general": [
+        {
+          "properties": {
+            "altText": {
+              "expr": {
+                "Literal": {
+                  "Value": "'หมายเหตุ: ไม่มีข้อมูลปริมาณจราจร จึงบอกไม่ได้ว่าถนนแบบไหนเสี่ยงที่สุดเมื่อคิดต่อการใช้ถนน ตารางแสดงเฉพาะแถวที่มีผู้บาดเจ็บตั้งแต่ 20 คน และไม่รวม Unknown กับ Unallocated ยังไม่ได้ตรวจสัดส่วน IBRS รายแบบถนน'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
     "drillFilterOtherVisuals": true
   }
 }

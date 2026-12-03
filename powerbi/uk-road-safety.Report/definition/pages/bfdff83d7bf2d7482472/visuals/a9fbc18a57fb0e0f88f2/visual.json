@@ -7,7 +7,7 @@
     "z": 1000,
     "height": 409.65517241379308,
     "width": 924,
-    "tabOrder": 1000
+    "tabOrder": 3500
   },
   "visual": {
     "visualType": "pivotTable",
@@ -117,6 +117,19 @@
               "expr": {
                 "Literal": {
                   "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "general": [
+        {
+          "properties": {
+            "altText": {
+              "expr": {
+                "Literal": {
+                  "Value": "'ปี 2025 ทั้ง 10 district มีผู้บาดเจ็บรวม 4,987 คน เป็นจักรยานใน Westminster 464 จาก 1,253 คน และใน Kensington and Chelsea 230 จาก 614 คน ช่องว่างคือไม่มีผู้บาดเจ็บในกลุ่มนั้น'"
                 }
               }
             }

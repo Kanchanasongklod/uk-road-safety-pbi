@@ -7,7 +7,7 @@
     "z": 1000,
     "height": 435,
     "width": 793,
-    "tabOrder": 1000
+    "tabOrder": 3500
   },
   "visual": {
     "visualType": "clusteredBarChart",
@@ -167,6 +167,19 @@
               "expr": {
                 "Literal": {
                   "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "general": [
+        {
+          "properties": {
+            "altText": {
+              "expr": {
+                "Literal": {
+                  "Value": "'ทุกกลุ่มผู้ใช้ถนน ปี 2025 ถนนมืดไม่มีไฟส่องสว่างมี KSI ต่อผู้บาดเจ็บ 100 คนสูงสุด 31.3 จากผู้บาดเจ็บ 8,364 คน ส่วนกลางวัน 22.5 จาก 91,168 คน'"
                 }
               }
             }

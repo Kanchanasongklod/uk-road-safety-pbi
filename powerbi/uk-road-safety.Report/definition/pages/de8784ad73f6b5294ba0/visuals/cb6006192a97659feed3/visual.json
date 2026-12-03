@@ -7,7 +7,7 @@
     "z": 3000,
     "height": 182,
     "width": 396,
-    "tabOrder": 3000
+    "tabOrder": 5062
   },
   "visual": {
     "visualType": "cardVisual",
@@ -47,6 +47,21 @@
           },
           "selector": {
             "metadata": "_Measures.KSI per 100k GB"
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "general": [
+        {
+          "properties": {
+            "altText": {
+              "expr": {
+                "Literal": {
+                  "Value": "'ปี 2025 ทั้ง Great Britain มีผู้เสียชีวิตและบาดเจ็บสาหัส 44.3 คนต่อประชากร 100,000 คน ใช้เทียบกับทุก district'"
+                }
+              }
+            }
           }
         }
       ]

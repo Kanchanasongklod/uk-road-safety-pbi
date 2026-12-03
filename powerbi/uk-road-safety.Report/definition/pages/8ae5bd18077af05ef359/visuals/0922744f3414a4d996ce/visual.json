@@ -7,7 +7,7 @@
     "z": 3000,
     "height": 115.25835866261399,
     "width": 256,
-    "tabOrder": 3000
+    "tabOrder": 7125
   },
   "visual": {
     "visualType": "cardVisual",
@@ -32,6 +32,21 @@
           ]
         }
       }
+    },
+    "visualContainerObjects": {
+      "general": [
+        {
+          "properties": {
+            "altText": {
+              "expr": {
+                "Literal": {
+                  "Value": "'อันดับของพื้นที่นี้ตาม KSI ต่อประชากร 100,000 คน ปี 2025 อันดับ 1 คือสูงที่สุด พื้นที่ที่มีประชากรน้อยกว่า 20,000 คนไม่มีอันดับ'"
+                }
+              }
+            }
+          }
+        }
+      ]
     },
     "drillFilterOtherVisuals": true
   },

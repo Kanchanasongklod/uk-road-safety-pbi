@@ -4,10 +4,10 @@
   "position": {
     "x": 0,
     "y": 0,
-    "z": 6000,
+    "z": 7500,
     "height": 50.541871921182263,
     "width": 1000.1970443349753,
-    "tabOrder": 7000
+    "tabOrder": 8000
   },
   "visual": {
     "visualType": "pageNavigator",
@@ -19,6 +19,21 @@
               "expr": {
                 "Literal": {
                   "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "general": [
+        {
+          "properties": {
+            "altText": {
+              "expr": {
+                "Literal": {
+                  "Value": "'ปุ่มไปหน้า พื้นที่ ผู้ใช้ถนน แบบถนน และช่วงเวลาและแสง'"
                 }
               }
             }

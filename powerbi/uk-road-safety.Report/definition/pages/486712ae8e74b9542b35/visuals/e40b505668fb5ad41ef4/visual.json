@@ -7,7 +7,7 @@
     "z": 2000,
     "height": 366.20060790273556,
     "width": 250.94224924012158,
-    "tabOrder": 2000
+    "tabOrder": 3500
   },
   "visual": {
     "visualType": "slicer",
@@ -52,6 +52,21 @@
       "general": [
         {
           "properties": {}
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "general": [
+        {
+          "properties": {
+            "altText": {
+              "expr": {
+                "Literal": {
+                  "Value": "'ตัวกรองกลุ่มผู้ใช้ถนน เลือกแล้วมีผลกับหน้าแบบถนนและหน้าช่วงเวลาและแสง'"
+                }
+              }
+            }
+          }
         }
       ]
     },

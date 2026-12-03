@@ -7,7 +7,7 @@
     "z": 4000,
     "height": 524.039408866995,
     "width": 1236.9458128078818,
-    "tabOrder": 4000
+    "tabOrder": 5031
   },
   "visual": {
     "visualType": "clusteredBarChart",
@@ -196,6 +196,19 @@
               "expr": {
                 "Literal": {
                   "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "general": [
+        {
+          "properties": {
+            "altText": {
+              "expr": {
+                "Literal": {
+                  "Value": "'ปี 2025 เรียงจากสูงไปต่ำ ตั้งแต่ Powys 134.2 ถึง Cotswold 87.4 ทั้ง 10 district สูงกว่าค่าของทั้ง Great Britain ที่ 44.3 ส่วน Powys มีผู้เสียชีวิตและบาดเจ็บสาหัส 181 คน'"
                 }
               }
             }

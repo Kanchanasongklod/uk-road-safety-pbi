@@ -7,7 +7,7 @@
     "z": 2000,
     "height": 115.25835866261399,
     "width": 256,
-    "tabOrder": 2000
+    "tabOrder": 7250
   },
   "visual": {
     "visualType": "cardVisual",
@@ -47,6 +47,21 @@
           },
           "selector": {
             "metadata": "_Measures.Population"
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "general": [
+        {
+          "properties": {
+            "altText": {
+              "expr": {
+                "Literal": {
+                  "Value": "'ประชากรกลางปี 2025 ของพื้นที่นี้ หน่วยเป็นคน'"
+                }
+              }
+            }
           }
         }
       ]

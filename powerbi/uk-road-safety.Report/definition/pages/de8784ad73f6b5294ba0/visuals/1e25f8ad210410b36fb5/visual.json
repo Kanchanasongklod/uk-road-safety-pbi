@@ -7,7 +7,7 @@
     "z": 1000,
     "height": 182.21674876847291,
     "width": 396,
-    "tabOrder": 1000
+    "tabOrder": 5250
   },
   "visual": {
     "visualType": "cardVisual",
@@ -51,6 +51,39 @@
         }
       ]
     },
+    "visualContainerObjects": {
+      "general": [
+        {
+          "properties": {
+            "altText": {
+              "expr": {
+                "Literal": {
+                  "Value": "'ปี 2025 ทั้ง Great Britain มีผู้เสียชีวิต 1,538 คน'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
     "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "e2f310bb0014d7b5e451",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "_Measures"
+              }
+            },
+            "Property": "Killed"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
   }
 }

@@ -7,7 +7,7 @@
     "z": 0,
     "height": 879.16256157635462,
     "width": 794.039408866995,
-    "tabOrder": 0
+    "tabOrder": 2000
   },
   "visual": {
     "visualType": "tableEx",
@@ -227,6 +227,19 @@
               "expr": {
                 "Literal": {
                   "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "general": [
+        {
+          "properties": {
+            "altText": {
+              "expr": {
+                "Literal": {
+                  "Value": "'ทุกกลุ่มผู้ใช้ถนน ปี 2025 Single carriageway ในชนบท 60 mph สูงสุด 31.9 จากผู้บาดเจ็บ 16,652 คน รองลงมา 50 mph 29.4 จาก 3,859 คน และ 20 mph 28.4 จาก 1,182 คน ส่วน Single carriageway ในเมือง 30 mph มีผู้บาดเจ็บมากที่สุด 39,855 คน อัตรา 23.2'"
                 }
               }
             }

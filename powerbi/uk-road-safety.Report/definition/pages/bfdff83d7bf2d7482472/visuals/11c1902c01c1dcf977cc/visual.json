@@ -7,7 +7,7 @@
     "z": 0,
     "height": 409,
     "width": 890,
-    "tabOrder": 0
+    "tabOrder": 3750
   },
   "visual": {
     "visualType": "pivotTable",
@@ -195,6 +195,19 @@
               "expr": {
                 "Literal": {
                   "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "general": [
+        {
+          "properties": {
+            "altText": {
+              "expr": {
+                "Literal": {
+                  "Value": "'ปี 2025 Westminster และ Kensington and Chelsea มีสัดส่วนจักรยานสูงกว่า Great Britain 24.5 และ 24.9 จุดร้อยละ แต่รถยนต์ต่ำกว่า 37.2 และ 35.9 จุดร้อยละ ส่วนอีก 8 district รถยนต์สูงกว่า 0.7 ถึง 17.4 จุดร้อยละ สูงสุดคือ Cotswold'"
                 }
               }
             }

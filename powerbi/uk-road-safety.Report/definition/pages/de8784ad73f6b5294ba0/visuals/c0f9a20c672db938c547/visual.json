@@ -32,6 +32,21 @@
         }
       ]
     },
+    "visualContainerObjects": {
+      "general": [
+        {
+          "properties": {
+            "altText": {
+              "expr": {
+                "Literal": {
+                  "Value": "'ปี 2025 Powys มีอัตรา KSI สูงสุดใน 348 district ที่จัดอันดับ โดยอยู่ที่ 134.2 ต่อประชากร 100,000 คน คิดเป็น 3.03 เท่าของอัตราทั้ง Great Britain'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
     "drillFilterOtherVisuals": true
   }
 }

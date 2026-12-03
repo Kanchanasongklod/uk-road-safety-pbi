@@ -7,7 +7,7 @@
     "z": 0,
     "height": 182.21674876847291,
     "width": 396,
-    "tabOrder": 0
+    "tabOrder": 5500
   },
   "visual": {
     "visualType": "cardVisual",
@@ -63,6 +63,21 @@
           },
           "selector": {
             "metadata": "_Measures.KSI"
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "general": [
+        {
+          "properties": {
+            "altText": {
+              "expr": {
+                "Literal": {
+                  "Value": "'ปี 2025 ทั้ง Great Britain มีผู้เสียชีวิตและบาดเจ็บสาหัส 29,918.4 คน เป็นค่าปรับแก้ตามวิธีของ DfT จึงมีทศนิยม'"
+                }
+              }
+            }
           }
         }
       ]

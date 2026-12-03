@@ -7,7 +7,7 @@
     "z": 6000,
     "height": 398,
     "width": 1236,
-    "tabOrder": 6000
+    "tabOrder": 7015
   },
   "visual": {
     "visualType": "clusteredBarChart",
@@ -241,6 +241,19 @@
               "expr": {
                 "Literal": {
                   "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "general": [
+        {
+          "properties": {
+            "altText": {
+              "expr": {
+                "Literal": {
+                  "Value": "'ส่วนต่างสัดส่วนผู้บาดเจ็บรายกลุ่มผู้ใช้ถนนของพื้นที่นี้เทียบ Great Britain ปี 2025 หน่วยจุดร้อยละ แท่งไปทางขวาคือสัดส่วนสูงกว่า ทางซ้ายคือต่ำกว่า ไม่รวมกลุ่มไม่ทราบ'"
                 }
               }
             }
