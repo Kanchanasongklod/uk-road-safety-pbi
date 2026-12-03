@@ -2,11 +2,11 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "a9fbc18a57fb0e0f88f2",
   "position": {
-    "x": 987.14285714285722,
-    "y": 63.201970443349126,
+    "x": 950,
+    "y": 172.90640394088669,
     "z": 1000,
-    "height": 367.5,
-    "width": 932.5,
+    "height": 409.65517241379308,
+    "width": 924,
     "tabOrder": 1000
   },
   "visual": {
@@ -46,8 +46,9 @@
                 }
               },
               "queryRef": "dim_area.Name",
-              "nativeQueryRef": "Name",
-              "active": true
+              "nativeQueryRef": "district",
+              "active": true,
+              "displayName": "district"
             }
           ]
         },
@@ -87,6 +88,41 @@
           }
         ]
       }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'จำนวนผู้บาดเจ็บรายกลุ่มผู้ใช้ถนนใน 10 district แรก (คน)'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
     },
     "drillFilterOtherVisuals": true
   },

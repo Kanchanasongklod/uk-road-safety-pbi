@@ -4,10 +4,10 @@
   "position": {
     "x": 43.768996960486319,
     "y": 214.46808510638297,
-    "z": 5,
+    "z": 5000,
     "height": 398.2978723404255,
-    "width": 748.44984802431611,
-    "tabOrder": 5
+    "width": 1236,
+    "tabOrder": 5000
   },
   "visual": {
     "visualType": "lineChart",
@@ -27,8 +27,9 @@
                 }
               },
               "queryRef": "dim_date.Month Name",
-              "nativeQueryRef": "Month Name",
-              "active": true
+              "nativeQueryRef": "เดือน",
+              "active": true,
+              "displayName": "เดือน"
             }
           ]
         },
@@ -46,7 +47,8 @@
                 }
               },
               "queryRef": "dim_date.Year",
-              "nativeQueryRef": "Year"
+              "nativeQueryRef": "ปี",
+              "displayName": "ปี"
             }
           ]
         },
@@ -70,52 +72,34 @@
         }
       }
     },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'KSI รายเดือน ปี 2024 เทียบ 2025'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
     "drillFilterOtherVisuals": true
-  },
-  "filterConfig": {
-    "filters": [
-      {
-        "name": "29bc7a9a432a9c6c78b0",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "dim_date"
-              }
-            },
-            "Property": "Month Name"
-          }
-        },
-        "type": "Categorical"
-      },
-      {
-        "name": "2508cf9149c957388621",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "dim_date"
-              }
-            },
-            "Property": "Year"
-          }
-        },
-        "type": "Advanced"
-      },
-      {
-        "name": "6afd862d9ccd1dc859f9",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "_Measures"
-              }
-            },
-            "Property": "KSI"
-          }
-        },
-        "type": "Advanced"
-      }
-    ]
   }
 }

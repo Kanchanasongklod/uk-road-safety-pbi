@@ -2,8 +2,8 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "70221a4049e92a9212bc",
   "position": {
-    "x": 46.551724137931032,
-    "y": 316.55172413793105,
+    "x": 50,
+    "y": 404.33497536945811,
     "z": 4000,
     "height": 524.039408866995,
     "width": 1236.9458128078818,
@@ -27,8 +27,9 @@
                 }
               },
               "queryRef": "dim_area.Name",
-              "nativeQueryRef": "Name",
-              "active": true
+              "nativeQueryRef": "district",
+              "active": true,
+              "displayName": "district"
             }
           ]
         },
@@ -174,6 +175,34 @@
         }
       ]
     },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'10 district ที่มี KSI ต่อประชากร 100,000 คนสูงสุด: Powys (134.2) สูงกว่า Westminster อันดับ 2 (126.2) อยู่ 8.0'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
     "drillFilterOtherVisuals": true
   },
   "filterConfig": {
@@ -254,76 +283,6 @@
           ]
         },
         "howCreated": "User"
-      },
-      {
-        "name": "6638f46b6a1357899963",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "dim_area"
-              }
-            },
-            "Property": "Name"
-          }
-        },
-        "type": "Categorical"
-      },
-      {
-        "name": "f703f8eb4636040bd1be",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "_Measures"
-              }
-            },
-            "Property": "KSI per 100k"
-          }
-        },
-        "type": "Advanced"
-      },
-      {
-        "name": "0f90a5d9003eb15a63dc",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "_Measures"
-              }
-            },
-            "Property": "KSI"
-          }
-        },
-        "type": "Advanced"
-      },
-      {
-        "name": "a0e03d73970b95d2d247",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "_Measures"
-              }
-            },
-            "Property": "Population"
-          }
-        },
-        "type": "Advanced"
-      },
-      {
-        "name": "a6cf1a926ec9b3f9380c",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "_Measures"
-              }
-            },
-            "Property": "% Injury-based"
-          }
-        },
-        "type": "Advanced"
       }
     ]
   }

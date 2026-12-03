@@ -1,0 +1,86 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "540062e0e0c45d21730e",
+  "position": {
+    "x": 1294,
+    "y": 214,
+    "z": 7000,
+    "height": 400,
+    "width": 580,
+    "tabOrder": 7000
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "หมายเหตุ",
+                    "textStyle": {
+                      "fontSize": "12pt"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "ข้อจำกัด 3: ไม่มีข้อมูลการใช้ถนนแยกตามกลุ่มผู้ใช้ถนน สัดส่วนสูงจึงบอกไม่ได้ว่ากลุ่มนั้นเสี่ยงกว่าหรือแค่ใช้ถนนมากกว่า",
+                    "textStyle": {
+                      "fontSize": "12pt"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "ข้อจำกัด 7: Area Rank มาจากอัตราที่นับผู้บาดเจ็บตามพื้นที่ที่เกิดเหตุ แต่หารด้วยคนที่อาศัยในพื้นที่ พื้นที่ที่มีคนเข้ามาทำงานหรือเที่ยวมากจึงอาจได้อันดับสูง",
+                    "textStyle": {
+                      "fontSize": "12pt"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "ข้อจำกัด 8: พื้นที่หรือกลุ่มที่มีคนน้อย อันดับและสัดส่วนแกว่งง่าย ให้ชี้ที่แท่งเพื่อดูจำนวนผู้บาดเจ็บของแต่ละกลุ่ม",
+                    "textStyle": {
+                      "fontSize": "12pt"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "ข้อจำกัด 10: ตัวเลขในการ์ดด้านบนและส่วนต่างสัดส่วนเป็นของปี 2025 ปีเดียว จึงสรุปไม่ได้ว่าจะเหมือนกันทุกปี",
+                    "textStyle": {
+                      "fontSize": "12pt"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "ข้อจำกัด 11: % Injury-based คือสัดส่วนผู้บาดเจ็บที่ตำรวจบันทึกความรุนแรงด้วยระบบตามการบาดเจ็บ (IBRS) ถ้าสัดส่วนนี้ต่ำ KSI ของพื้นที่นั้นไม่แน่นอนมากกว่า",
+                    "textStyle": {
+                      "fontSize": "12pt"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

@@ -2,12 +2,12 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "3c05fb40eb7f68effbc7",
   "position": {
-    "x": 22.102839600920952,
-    "y": 556.991557943208,
-    "z": 4,
-    "height": 489,
-    "width": 928,
-    "tabOrder": 4
+    "x": 50,
+    "y": 616,
+    "z": 3000,
+    "height": 448.22660098522164,
+    "width": 780,
+    "tabOrder": 3000
   },
   "visual": {
     "visualType": "clusteredBarChart",
@@ -27,8 +27,9 @@
                 }
               },
               "queryRef": "lk_light_conditions.label",
-              "nativeQueryRef": "label",
-              "active": true
+              "nativeQueryRef": "สภาพแสง",
+              "active": true,
+              "displayName": "สภาพแสง"
             }
           ]
         },
@@ -146,6 +147,34 @@
         }
       ]
     },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'ผู้เสียชีวิตต่อผู้บาดเจ็บ 100 คนตามสภาพแสง: ถนนมืดไม่มีไฟส่องสว่าง 3.65 เทียบกลางวัน 1.00 (ทุกกลุ่มผู้ใช้ถนน)'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
     "drillFilterOtherVisuals": true
   },
   "filterConfig": {
@@ -221,34 +250,6 @@
             }
           ]
         }
-      },
-      {
-        "name": "b69d715e26a9db1f5777",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "_Measures"
-              }
-            },
-            "Property": "Killed per 100 Casualties"
-          }
-        },
-        "type": "Advanced"
-      },
-      {
-        "name": "d689010791b635e0acfa",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "_Measures"
-              }
-            },
-            "Property": "Casualties"
-          }
-        },
-        "type": "Advanced"
       }
     ]
   }

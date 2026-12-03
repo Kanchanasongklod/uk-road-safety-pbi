@@ -49,7 +49,7 @@
                     [
                       {
                         "Literal": {
-                          "Value": "'East Lindsey'"
+                          "Value": "'Powys'"
                         }
                       }
                     ]
@@ -70,8 +70,6 @@
       {
         "name": "4a996da3ebb8d3edea3d",
         "boundFilter": "646e47d9cbfab9fadb15",
-        "asAggregation": false,
-        "qnaSingleSelectRequired": false,
         "fieldExpr": {
           "Column": {
             "Expression": {

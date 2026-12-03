@@ -1,0 +1,37 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "0f85c9c25e8cea972748",
+  "position": {
+    "x": 50,
+    "y": 97,
+    "z": 5000,
+    "height": 70,
+    "width": 1824,
+    "tabOrder": 4000
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "ปี 2025 ถนนชนบทที่จำกัดความเร็ว 60 mph แบบ Single carriageway มี KSI 31.9 ต่อผู้บาดเจ็บ 100 คน สูงที่สุดในตาราง (ทุกกลุ่มผู้ใช้ถนน)",
+                    "textStyle": {
+                      "fontWeight": "bold",
+                      "fontSize": "20pt"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

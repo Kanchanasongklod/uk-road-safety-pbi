@@ -2,11 +2,11 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "4488d7f3de9d12612448",
   "position": {
-    "x": 22.610837438423644,
-    "y": 51.871921182266007,
+    "x": 50,
+    "y": 175,
     "z": 0,
-    "height": 489.20951650038376,
-    "width": 928.31926323868,
+    "height": 435,
+    "width": 780,
     "tabOrder": 0
   },
   "visual": {
@@ -27,8 +27,9 @@
                 }
               },
               "queryRef": "fact_collision.time_band",
-              "nativeQueryRef": "time_band",
-              "active": true
+              "nativeQueryRef": "ช่วงเวลา",
+              "active": true,
+              "displayName": "ช่วงเวลา"
             }
           ]
         },
@@ -145,52 +146,34 @@
         }
       ]
     },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'KSI ต่อผู้บาดเจ็บ 100 คนตามช่วงเวลา: 00-06 สูงสุด 28.3 ส่วน 07-09 ต่ำสุด 20.4 (ทุกกลุ่มผู้ใช้ถนน)'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
     "drillFilterOtherVisuals": true
-  },
-  "filterConfig": {
-    "filters": [
-      {
-        "name": "f367613ccaf908aa9a57",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "fact_collision"
-              }
-            },
-            "Property": "time_band"
-          }
-        },
-        "type": "Categorical"
-      },
-      {
-        "name": "d3981d72c966e679fbf1",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "_Measures"
-              }
-            },
-            "Property": "KSI per 100 Casualties"
-          }
-        },
-        "type": "Advanced"
-      },
-      {
-        "name": "de0d98c85e82ca296f8f",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "_Measures"
-              }
-            },
-            "Property": "Casualties"
-          }
-        },
-        "type": "Advanced"
-      }
-    ]
   }
 }

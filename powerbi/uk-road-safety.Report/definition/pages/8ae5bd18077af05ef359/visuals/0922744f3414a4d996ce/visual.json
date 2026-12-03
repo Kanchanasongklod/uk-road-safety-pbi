@@ -2,12 +2,12 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "0922744f3414a4d996ce",
   "position": {
-    "x": 469.78723404255334,
-    "y": 67.112462006079028,
-    "z": 3,
+    "x": 744,
+    "y": 67,
+    "z": 3000,
     "height": 115.25835866261399,
-    "width": 129.84802431610942,
-    "tabOrder": 3
+    "width": 256,
+    "tabOrder": 3000
   },
   "visual": {
     "visualType": "cardVisual",
@@ -90,20 +90,6 @@
           ]
         },
         "howCreated": "User"
-      },
-      {
-        "name": "c29e41c8becfb00ca6e4",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "_Measures"
-              }
-            },
-            "Property": "Area Rank"
-          }
-        },
-        "type": "Advanced"
       }
     ]
   }

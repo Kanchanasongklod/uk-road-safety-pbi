@@ -2,12 +2,12 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "c7a6fc824520f03256fd",
   "position": {
-    "x": 43.768996960486305,
+    "x": 44,
     "y": 67.112462006079028,
-    "z": 1,
+    "z": 1000,
     "height": 115.25835866261399,
-    "width": 213.00911854103344,
-    "tabOrder": 1
+    "width": 396,
+    "tabOrder": 1000
   },
   "visual": {
     "visualType": "cardVisual",
@@ -32,35 +32,13 @@
                 }
               },
               "queryRef": "Min(dim_area.Name)",
-              "nativeQueryRef": "Name"
+              "nativeQueryRef": "district",
+              "displayName": "district"
             }
           ]
         }
       }
     },
     "drillFilterOtherVisuals": true
-  },
-  "filterConfig": {
-    "filters": [
-      {
-        "name": "7f221e656fe4160d72a2",
-        "field": {
-          "Aggregation": {
-            "Expression": {
-              "Column": {
-                "Expression": {
-                  "SourceRef": {
-                    "Entity": "dim_area"
-                  }
-                },
-                "Property": "Name"
-              }
-            },
-            "Function": 3
-          }
-        },
-        "type": "Advanced"
-      }
-    ]
   }
 }

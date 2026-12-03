@@ -1,0 +1,37 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "2b1e85c892ae494bab34",
+  "position": {
+    "x": 50.541871921182263,
+    "y": 97.0935960591133,
+    "z": 4000,
+    "height": 63.8423645320197,
+    "width": 1824,
+    "tabOrder": 3000
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "ปี 2025 สัดส่วนผู้บาดเจ็บที่เป็นนักปั่นจักรยานใน Westminster และ Kensington and Chelsea สูงกว่าทั้ง Great Britain 24.5 และ 24.9 จุดร้อยละ ตามลำดับ",
+                    "textStyle": {
+                      "fontWeight": "bold",
+                      "fontSize": "20pt"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

@@ -2,11 +2,11 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "4372e8fb025989a77fe2",
   "position": {
-    "x": 36.474164133738604,
-    "y": 70.030395136778111,
+    "x": 50.541871921182263,
+    "y": 175.56650246305418,
     "z": 0,
-    "height": 964.37689969604867,
-    "width": 754.28571428571422,
+    "height": 879.16256157635462,
+    "width": 794.039408866995,
     "tabOrder": 0
   },
   "visual": {
@@ -27,7 +27,8 @@
                 }
               },
               "queryRef": "fact_collision.speed_limit",
-              "nativeQueryRef": "speed_limit"
+              "nativeQueryRef": "ความเร็วจำกัด (mph)",
+              "displayName": "ความเร็วจำกัด (mph)"
             },
             {
               "field": {
@@ -41,7 +42,8 @@
                 }
               },
               "queryRef": "lk_road_type.label",
-              "nativeQueryRef": "label"
+              "nativeQueryRef": "แบบถนน",
+              "displayName": "แบบถนน"
             },
             {
               "field": {
@@ -55,7 +57,8 @@
                 }
               },
               "queryRef": "lk_urban_or_rural_area.label",
-              "nativeQueryRef": "label1"
+              "nativeQueryRef": "เมือง/ชนบท",
+              "displayName": "เมือง/ชนบท"
             },
             {
               "field": {
@@ -192,6 +195,41 @@
               }
             ],
             "metadata": "_Measures.KSI per 100 Casualties"
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'แบบถนนเรียงตาม KSI ต่อผู้บาดเจ็บ 100 คน (เฉพาะแถวที่มีผู้บาดเจ็บตั้งแต่ 20 คน)'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
           }
         }
       ]
@@ -399,20 +437,6 @@
         }
       },
       {
-        "name": "c3bcc34f256997f7d934",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "fact_collision"
-              }
-            },
-            "Property": "speed_limit"
-          }
-        },
-        "type": "Categorical"
-      },
-      {
         "name": "3d4e5d82b1374492c428",
         "field": {
           "Measure": {
@@ -459,34 +483,6 @@
             }
           ]
         }
-      },
-      {
-        "name": "c69d6d42507f27fb28a9",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "_Measures"
-              }
-            },
-            "Property": "KSI per 100 Casualties"
-          }
-        },
-        "type": "Advanced"
-      },
-      {
-        "name": "72f9b31eae6d412bfe23",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "_Measures"
-              }
-            },
-            "Property": "Killed per 100 Casualties"
-          }
-        },
-        "type": "Advanced"
       }
     ]
   }

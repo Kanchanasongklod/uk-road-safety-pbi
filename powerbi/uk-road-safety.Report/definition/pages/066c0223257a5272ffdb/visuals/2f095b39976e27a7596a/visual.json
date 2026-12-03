@@ -1,0 +1,37 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "2f095b39976e27a7596a",
+  "position": {
+    "x": 50.541871921182263,
+    "y": 97.0935960591133,
+    "z": 7000,
+    "height": 59.85221674876847,
+    "width": 1848.7684729064038,
+    "tabOrder": 6000
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "ปี 2025 KSI ต่อผู้บาดเจ็บ 100 คน ช่วงเวลาที่สูงสุดคือ 00-06 อยู่ที่ 28.3 และสภาพแสงที่สูงสุดคือถนนมืดที่ไม่มีไฟส่องสว่าง อยู่ที่ 31.3 (ทุกกลุ่มผู้ใช้ถนน)",
+                    "textStyle": {
+                      "fontWeight": "bold",
+                      "fontSize": "20pt"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

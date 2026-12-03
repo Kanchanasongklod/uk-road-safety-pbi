@@ -2,11 +2,11 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "11c1902c01c1dcf977cc",
   "position": {
-    "x": 0,
-    "y": 63.201970443349126,
+    "x": 50,
+    "y": 172.90640394088669,
     "z": 0,
-    "height": 368.57142857142861,
-    "width": 987.14285714285722,
+    "height": 409,
+    "width": 890,
     "tabOrder": 0
   },
   "visual": {
@@ -46,8 +46,9 @@
                 }
               },
               "queryRef": "dim_area.Name",
-              "nativeQueryRef": "Name",
-              "active": true
+              "nativeQueryRef": "district",
+              "active": true,
+              "displayName": "district"
             }
           ]
         },
@@ -142,6 +143,61 @@
               }
             ],
             "metadata": "_Measures.% of Casualties Diff vs GB (pp)"
+          }
+        }
+      ],
+      "subTotals": [
+        {
+          "properties": {
+            "columnSubtotals": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "rowSubtotals": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'8 จาก 10 district แรกมีสัดส่วนผู้บาดเจ็บกลุ่มรถยนต์สูงกว่า Great Britain (ส่วนต่าง จุดร้อยละ)'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
           }
         }
       ]
@@ -280,6 +336,78 @@
           ]
         },
         "howCreated": "User"
+      },
+      {
+        "name": "329593fbe527338a3e41",
+        "field": {
+          "Column": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "lk_casualty_type"
+              }
+            },
+            "Property": "road_user_group"
+          }
+        },
+        "type": "Categorical",
+        "filter": {
+          "Version": 2,
+          "From": [
+            {
+              "Name": "l",
+              "Entity": "lk_casualty_type",
+              "Type": 0
+            }
+          ],
+          "Where": [
+            {
+              "Condition": {
+                "Not": {
+                  "Expression": {
+                    "In": {
+                      "Expressions": [
+                        {
+                          "Column": {
+                            "Expression": {
+                              "SourceRef": {
+                                "Source": "l"
+                              }
+                            },
+                            "Property": "road_user_group"
+                          }
+                        }
+                      ],
+                      "Values": [
+                        [
+                          {
+                            "Literal": {
+                              "Value": "'ไม่ทราบ'"
+                            }
+                          }
+                        ]
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          ]
+        },
+        "objects": {
+          "general": [
+            {
+              "properties": {
+                "isInvertedSelectionMode": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "true"
+                    }
+                  }
+                }
+              }
+            }
+          ]
+        }
       }
     ]
   }

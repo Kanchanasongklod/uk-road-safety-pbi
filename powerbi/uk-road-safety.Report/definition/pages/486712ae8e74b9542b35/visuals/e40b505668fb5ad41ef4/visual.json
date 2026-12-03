@@ -3,11 +3,11 @@
   "name": "e40b505668fb5ad41ef4",
   "position": {
     "x": 1642.7963525835867,
-    "y": 70.030395136778111,
-    "z": 1001,
+    "y": 175,
+    "z": 2000,
     "height": 366.20060790273556,
     "width": 250.94224924012158,
-    "tabOrder": 1001
+    "tabOrder": 2000
   },
   "visual": {
     "visualType": "slicer",
@@ -27,8 +27,9 @@
                 }
               },
               "queryRef": "lk_casualty_type.road_user_group",
-              "nativeQueryRef": "road_user_group",
-              "active": true
+              "nativeQueryRef": "กลุ่มผู้ใช้ถนน",
+              "active": true,
+              "displayName": "กลุ่มผู้ใช้ถนน"
             }
           ]
         }
@@ -75,7 +76,65 @@
             "Property": "road_user_group"
           }
         },
-        "type": "Categorical"
+        "type": "Categorical",
+        "filter": {
+          "Version": 2,
+          "From": [
+            {
+              "Name": "l",
+              "Entity": "lk_casualty_type",
+              "Type": 0
+            }
+          ],
+          "Where": [
+            {
+              "Condition": {
+                "Not": {
+                  "Expression": {
+                    "In": {
+                      "Expressions": [
+                        {
+                          "Column": {
+                            "Expression": {
+                              "SourceRef": {
+                                "Source": "l"
+                              }
+                            },
+                            "Property": "road_user_group"
+                          }
+                        }
+                      ],
+                      "Values": [
+                        [
+                          {
+                            "Literal": {
+                              "Value": "'ไม่ทราบ'"
+                            }
+                          }
+                        ]
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          ]
+        },
+        "objects": {
+          "general": [
+            {
+              "properties": {
+                "isInvertedSelectionMode": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "true"
+                    }
+                  }
+                }
+              }
+            }
+          ]
+        }
       }
     ]
   }

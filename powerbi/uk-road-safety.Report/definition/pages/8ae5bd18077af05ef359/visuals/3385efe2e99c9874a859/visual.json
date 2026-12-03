@@ -2,12 +2,12 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "3385efe2e99c9874a859",
   "position": {
-    "x": 291.793313069909,
-    "y": 67.112462006079028,
-    "z": 2,
+    "x": 464,
+    "y": 67,
+    "z": 2000,
     "height": 115.25835866261399,
-    "width": 141.51975683890578,
-    "tabOrder": 2
+    "width": 256,
+    "tabOrder": 2000
   },
   "visual": {
     "visualType": "cardVisual",
@@ -33,24 +33,28 @@
         }
       }
     },
+    "objects": {
+      "value": [
+        {
+          "properties": {
+            "labelDisplayUnits": {
+              "expr": {
+                "Literal": {
+                  "Value": "1D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "_Measures.Population"
+          }
+        }
+      ]
+    },
     "drillFilterOtherVisuals": true
   },
   "filterConfig": {
     "filters": [
-      {
-        "name": "4c545f190b1193cfcc6f",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "_Measures"
-              }
-            },
-            "Property": "Population"
-          }
-        },
-        "type": "Advanced"
-      },
       {
         "name": "2ffccf41d856ca924a89",
         "field": {

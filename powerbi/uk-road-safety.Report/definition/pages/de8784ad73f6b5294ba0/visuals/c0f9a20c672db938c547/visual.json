@@ -1,0 +1,37 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "c0f9a20c672db938c547",
+  "position": {
+    "x": 50.541871921182263,
+    "y": 97.0935960591133,
+    "z": 7000,
+    "height": 57.192118226600982,
+    "width": 1803.5467980295566,
+    "tabOrder": 6000
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "ปี 2025 Powys มีอัตรา KSI สูงสุดใน 348 district ที่จัดอันดับ โดยอยู่ที่ 134.2 ต่อประชากร 100,000 คน คิดเป็น 3.03 เท่าของอัตราทั้ง Great Britain",
+                    "textStyle": {
+                      "fontWeight": "bold",
+                      "fontSize": "20pt"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}
