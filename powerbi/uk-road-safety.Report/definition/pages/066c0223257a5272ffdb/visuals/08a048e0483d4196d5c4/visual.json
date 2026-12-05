@@ -1,0 +1,91 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "08a048e0483d4196d5c4",
+  "position": {
+    "x": 840,
+    "y": 890,
+    "z": 7001,
+    "height": 174,
+    "width": 1054,
+    "tabOrder": 0
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "ข้อเสนอแนะจากทั้งรายงาน ปี 2025 (ข้อจำกัดดูหมายเหตุในหน้าที่อ้าง)",
+                    "textStyle": {
+                      "fontSize": "12pt"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "ตรวจ Powys เป็นพื้นที่แรก: KSI 134.2 ต่อประชากร 100,000 คน หรือ 3.03 เท่าของ Great Britain (หน้าพื้นที่)",
+                    "textStyle": {
+                      "fontSize": "12pt"
+                    }
+                  }
+                ],
+                "listType": "ordered"
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "เลือกกลุ่มเป้าหมายรณรงค์แยกตามพื้นที่: Westminster และ Kensington and Chelsea เริ่มดูนักปั่นจักรยาน (สูงกว่า Great Britain 24.5 และ 24.9 จุดร้อยละ) และคนเดินถนน; อีก 8 district เริ่มดูผู้ใช้รถยนต์ ส่วนรถจักรยานยนต์ให้ดูใน 7 จาก 10 district (หน้าผู้ใช้ถนน)",
+                    "textStyle": {
+                      "fontSize": "12pt"
+                    }
+                  }
+                ],
+                "listType": "ordered"
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "พิจารณาถนนสองแบบก่อนเลือกจุดเริ่มใช้งบ: ถนนชนบท 60 mph แบบ Single carriageway มี KSI 31.9 ต่อผู้บาดเจ็บ 100 คน ส่วนถนนในเมือง 30 mph แบบเดียวกันมีผู้บาดเจ็บมากที่สุด 39,855 คน (หน้าแบบถนน)",
+                    "textStyle": {
+                      "fontSize": "12pt"
+                    }
+                  }
+                ],
+                "listType": "ordered"
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": ""
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "general": [
+        {
+          "properties": {
+            "altText": {
+              "expr": {
+                "Literal": {
+                  "Value": "'ข้อเสนอแนะจากรายงาน ปี 2025: เริ่มตรวจ Powys (KSI 134.2 ต่อประชากร 100,000 คน) เลือกกลุ่มเป้าหมายรณรงค์แยกตามพื้นที่ และชั่งระหว่างถนน Single carriageway ชนบท 60 mph (KSI 31.9 ต่อผู้บาดเจ็บ 100 คน) กับในเมือง 30 mph (ผู้บาดเจ็บ 39,855 คน)'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}
