@@ -6,6 +6,8 @@
 
 ![หน้าพื้นที่: 10 district ที่มี KSI ต่อประชากร 100,000 คนสูงสุด](images/share-area.png)
 
+[เปิดรายงานบนเว็บ](https://app.powerbi.com/view?r=eyJrIjoiNGVjYjJmZDctZGE1Mi00MjkwLWFhZDItMTBjZjhjMWQ0NDAwIiwidCI6IjBkNjI1YWNlLTAwZGQtNGY0Mi1iMTM1LWUxNWI0YjljNzU0MCIsImMiOjEwfQ%3D%3D&pageName=de8784ad73f6b5294ba0) ได้โดยไม่ต้องลงชื่อเข้าใช้ ในหน้าพื้นที่ คลิกขวาแท่ง district แล้วเลือก Drill through > รายละเอียดพื้นที่ เพื่อดูรายละเอียดของพื้นที่นั้น
+
 ## ข้อค้นพบ ปี 2025
 
 - Powys มีอัตราผู้เสียชีวิตหรือบาดเจ็บสาหัส (เรียกย่อว่า KSI) สูงที่สุดใน 348 district (เขตปกครองท้องถิ่น) ที่มีประชากรตั้งแต่ 20,000 คน คือ 134.2 คนต่อประชากร 100,000 คน (KSI 181 คน) สูงเป็น 3.03 เท่าของค่าทั้ง Great Britain ที่ 44.3 คน
