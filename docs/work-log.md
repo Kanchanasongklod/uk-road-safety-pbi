@@ -370,3 +370,5 @@
 
 งานอื่นใน Phase นี้:
 - แคปภาพหน้ารายงาน 4 หน้าไว้ใน `images/` เขียน README และทดสอบ clone repo ไปโฟลเดอร์ใหม่ แก้ `RootFolder` แล้ว refresh ตามวิธีใน README ได้ จำนวนแถวตรงกับก่อน clone (fact_collision 202,452 fact_casualty 256,155)
+- ตรวจ repo ก่อนเปิดเป็นสาธารณะ: เอกสารใน `docs/` ตรงกับ model (data dictionary 40 คอลัมน์ measure 16 ตัว) และไม่มีข้อความจากแม่แบบเหลือ · ภาพและเอกสารไม่มีอีเมล เบอร์โทร หรือที่อยู่ไฟล์ที่มีชื่อผู้ใช้ Windows และทุก commit ใช้อีเมล noreply ของ GitHub · `cache.abf` และ `localSettings.json` ของ Power BI ไม่อยู่ใน repo เพราะ `.gitignore` กันไว้ · ไฟล์ดิบใช้สัญญาอนุญาต OGL v3.0 ไฟล์ใน `data/reference/` สร้างเอง และไม่มีไฟล์เกิน 50 MB (ใหญ่สุด `fact_collision.csv` 23.5 MB) · เพิ่มหมายเหตุใน `dax-measures.md` ว่าหน้า `test` และ `analysis 3` ลบแล้ว
+- ใส่คำอธิบาย Topics และลิงก์รายงานบนเว็บในส่วน About ของ repo แล้วเปลี่ยน repo เป็น public จากนั้นเปิด repo ในหน้าต่างไม่ระบุตัวตนของ Chrome ที่ไม่ได้ลงชื่อเข้าใช้ เห็น README ภาพครบ 5 ภาพ และลิงก์ใน README กับ About เปิดได้ทุกลิงก์
