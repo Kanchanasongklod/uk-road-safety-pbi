@@ -27,7 +27,8 @@
                 }
               },
               "queryRef": "_Measures.Population",
-              "nativeQueryRef": "Population"
+              "nativeQueryRef": "ประชากร",
+              "displayName": "ประชากร"
             }
           ]
         }
@@ -47,6 +48,33 @@
           },
           "selector": {
             "metadata": "_Measures.Population"
+          }
+        },
+        {
+          "properties": {
+            "horizontalAlignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "id": "default"
+          }
+        }
+      ],
+      "layout": [
+        {
+          "properties": {
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'middle'"
+                }
+              }
+            }
           }
         }
       ]

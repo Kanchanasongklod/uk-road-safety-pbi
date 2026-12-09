@@ -2,11 +2,11 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "a81b8e66d5a4e274ecd4",
   "position": {
-    "x": 1294.1379310344828,
-    "y": 406.99507389162562,
+    "x": 1306.1083743842364,
+    "y": 335.17241379310343,
     "z": 5000,
-    "height": 524.039408866995,
-    "width": 579.90147783251234,
+    "height": 497.4384236453202,
+    "width": 567.93103448275861,
     "tabOrder": 5000
   },
   "visual": {
@@ -21,7 +21,9 @@
                   {
                     "value": "หมายเหตุ",
                     "textStyle": {
-                      "fontSize": "12pt"
+                      "fontWeight": "bold",
+                      "fontFamily": "Arial",
+                      "fontSize": "16pt"
                     }
                   }
                 ]
@@ -29,9 +31,18 @@
               {
                 "textRuns": [
                   {
-                    "value": "KSI คือผู้เสียชีวิตและบาดเจ็บสาหัส ใช้ค่าปรับแก้ตามวิธีของ Department for Transport (DfT) จึงมีทศนิยม",
+                    "value": "KSI ",
                     "textStyle": {
-                      "fontSize": "12pt"
+                      "fontWeight": "bold",
+                      "fontFamily": "Arial",
+                      "fontSize": "16pt"
+                    }
+                  },
+                  {
+                    "value": "คือผู้เสียชีวิตหรือบาดเจ็บสาหัส ใช้ค่าปรับแก้ตามวิธีของ Department for Transport (DfT) จึงมีทศนิยม ",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "16pt"
                     }
                   }
                 ]
@@ -39,9 +50,33 @@
               {
                 "textRuns": [
                   {
-                    "value": "ข้อจำกัด 3: ไม่มีข้อมูลปริมาณจราจรหรือระยะทางที่เดินทาง อัตรานี้จึงไม่ใช่ความเสี่ยงต่อการเดินทาง",
+                    "value": "เขต",
                     "textStyle": {
-                      "fontSize": "12pt"
+                      "fontWeight": "bold",
+                      "fontFamily": "Arial",
+                      "fontSize": "16pt"
+                    }
+                  },
+                  {
+                    "value": " คือเขตปกครองท้องถิ่น (",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "16pt"
+                    }
+                  },
+                  {
+                    "value": "district",
+                    "textStyle": {
+                      "fontWeight": "bold",
+                      "fontFamily": "Arial",
+                      "fontSize": "16pt"
+                    }
+                  },
+                  {
+                    "value": ") ของ Great Britain",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "16pt"
                     }
                   }
                 ]
@@ -49,9 +84,18 @@
               {
                 "textRuns": [
                   {
-                    "value": "ข้อจำกัด 7: อัตรานับผู้บาดเจ็บตามพื้นที่ที่เกิดเหตุ แต่หารด้วยคนที่อาศัยในพื้นที่ พื้นที่ที่มีคนเข้ามาทำงานหรือเที่ยวมากจึงอาจได้อัตราสูง",
+                    "value": "ข้อจำกัด 3",
                     "textStyle": {
-                      "fontSize": "12pt"
+                      "fontWeight": "bold",
+                      "fontFamily": "Arial",
+                      "fontSize": "16pt"
+                    }
+                  },
+                  {
+                    "value": " : ไม่มีข้อมูลปริมาณจราจรหรือระยะทางที่เดินทาง อัตรานี้จึงไม่ใช่ความเสี่ยงต่อการเดินทาง",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "16pt"
                     }
                   }
                 ]
@@ -59,9 +103,18 @@
               {
                 "textRuns": [
                   {
-                    "value": "ข้อจำกัด 8: พื้นที่ที่มีคนน้อย อัตราแกว่งง่าย จึงจัดอันดับเฉพาะ district ที่มีประชากรตั้งแต่ 20,000 คน รวม 348 แห่ง",
+                    "value": "ข้อจำกัด 7",
                     "textStyle": {
-                      "fontSize": "12pt"
+                      "fontWeight": "bold",
+                      "fontFamily": "Arial",
+                      "fontSize": "16pt"
+                    }
+                  },
+                  {
+                    "value": " : อัตรานับผู้บาดเจ็บตามพื้นที่ที่เกิดเหตุ แต่หารด้วยคนที่อาศัยในพื้นที่ พื้นที่ที่มีคนเข้ามาทำงานหรือเที่ยวมากจึงอาจได้อัตราสูง",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "16pt"
                     }
                   }
                 ]
@@ -69,9 +122,18 @@
               {
                 "textRuns": [
                   {
-                    "value": "ข้อจำกัด 10: ใช้ข้อมูลปี 2025 ปีเดียว จึงสรุปไม่ได้ว่าจะเกิดแบบเดียวกันทุกปี",
+                    "value": "ข้อจำกัด 8",
                     "textStyle": {
-                      "fontSize": "12pt"
+                      "fontWeight": "bold",
+                      "fontFamily": "Arial",
+                      "fontSize": "16pt"
+                    }
+                  },
+                  {
+                    "value": " : พื้นที่ที่มีคนน้อย อัตราแกว่งง่าย จึงจัดอันดับเฉพาะเขตที่มีประชากรตั้งแต่ 20,000 คน รวม 348 แห่ง",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "16pt"
                     }
                   }
                 ]
@@ -79,9 +141,37 @@
               {
                 "textRuns": [
                   {
-                    "value": "ข้อจำกัด 11: ตำรวจแต่ละพื้นที่บันทึกความรุนแรงด้วยระบบตามการบาดเจ็บ (IBRS) ในสัดส่วนต่างกัน KSI ของพื้นที่ที่ใช้ IBRS น้อยจึงไม่แน่นอนมากกว่า เช่น East Lindsey ที่ใช้ 0%",
+                    "value": "ข้อจำกัด 10",
                     "textStyle": {
-                      "fontSize": "12pt"
+                      "fontWeight": "bold",
+                      "fontFamily": "Arial",
+                      "fontSize": "16pt"
+                    }
+                  },
+                  {
+                    "value": " : ใช้ข้อมูลปี 2025 ปีเดียว จึงสรุปไม่ได้ว่าจะเกิดแบบเดียวกันทุกปี",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "16pt"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "ข้อจำกัด 11",
+                    "textStyle": {
+                      "fontWeight": "bold",
+                      "fontFamily": "Arial",
+                      "fontSize": "16pt"
+                    }
+                  },
+                  {
+                    "value": " : ตำรวจแต่ละพื้นที่บันทึกความรุนแรงด้วยระบบตามการบาดเจ็บ (IBRS) ในสัดส่วนต่างกัน KSI ของพื้นที่ที่ใช้ IBRS น้อยจึงไม่แน่นอนมากกว่า เช่น East Lindsey ที่ใช้ 0%",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "16pt"
                     }
                   }
                 ]
@@ -91,7 +181,8 @@
                   {
                     "value": "อัตราของ Barnsley และ Sheffield เป็นค่าประมาณ เพราะไฟล์ประชากรปี 2025 มีแค่รหัสพื้นที่เดิมของ 2 พื้นที่นี้",
                     "textStyle": {
-                      "fontSize": "12pt"
+                      "fontFamily": "Arial",
+                      "fontSize": "16pt"
                     }
                   }
                 ]

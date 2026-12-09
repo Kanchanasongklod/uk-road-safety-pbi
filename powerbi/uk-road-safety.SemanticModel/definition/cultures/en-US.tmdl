@@ -1455,7 +1455,7 @@ cultureInfo en-US
 			          }
 			        },
 			        {
-			          "district": {
+			          "เขต": {
 			            "State": "Suggested",
 			            "Source": {
 			              "Type": "External",
@@ -2382,7 +2382,7 @@ cultureInfo en-US
 			          }
 			        },
 			        {
-			          "ความเร็วจำกัด (mph)": {
+			          "ความเร็วจำกัด (ไมล์/ชม.)": {
 			            "State": "Suggested",
 			            "Source": {
 			              "Type": "External",
@@ -4220,6 +4220,16 @@ cultureInfo en-US
 			            },
 			            "Weight": 0.476
 			          }
+			        },
+			        {
+			          "ผู้บาดเจ็บทุกระดับ": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
 			        }
 			      ]
 			    },
@@ -4235,6 +4245,16 @@ cultureInfo en-US
 			        {
 			          "killed": {
 			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "ผู้เสียชีวิต": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
 			          }
 			        }
 			      ]
@@ -4252,6 +4272,16 @@ cultureInfo en-US
 			          "ksi": {
 			            "State": "Generated"
 			          }
+			        },
+			        {
+			          "ผู้เสียชีวิตหรือบาดเจ็บสาหัส (KSI)": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
 			        }
 			      ]
 			    },
@@ -4267,6 +4297,16 @@ cultureInfo en-US
 			        {
 			          "KSI per 100 casualties": {
 			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "KSI ต่อผู้บาดเจ็บ 100 คน": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
 			          }
 			        }
 			      ]
@@ -4442,6 +4482,16 @@ cultureInfo en-US
 			            },
 			            "Weight": 0.45
 			          }
+			        },
+			        {
+			          "ผู้เสียชีวิตต่อผู้บาดเจ็บ 100 คน": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
 			        }
 			      ]
 			    },
@@ -4478,6 +4528,16 @@ cultureInfo en-US
 			            },
 			            "Weight": 0.491
 			          }
+			        },
+			        {
+			          "ประชากร": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
 			        }
 			      ]
 			    },
@@ -4494,6 +4554,16 @@ cultureInfo en-US
 			          "KSI per 100k": {
 			            "State": "Generated"
 			          }
+			        },
+			        {
+			          "KSI ต่อประชากร 100,000 คน": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
 			        }
 			      ]
 			    },
@@ -4509,6 +4579,16 @@ cultureInfo en-US
 			        {
 			          "KSI per 100k GB": {
 			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "KSI ต่อประชากร 100,000 คน (ทั้ง Great Britain)": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
 			          }
 			        }
 			      ]
@@ -4642,6 +4722,16 @@ cultureInfo en-US
 			            },
 			            "Weight": 0.582
 			          }
+			        },
+			        {
+			          "อันดับ (จาก 348 เขต)": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
 			        }
 			      ]
 			    },
@@ -4699,6 +4789,16 @@ cultureInfo en-US
 			          "% of casualties diff vs GB": {
 			            "State": "Generated",
 			            "Weight": 0.75
+			          }
+			        },
+			        {
+			          "ส่วนต่างจาก Great Britain (จุดร้อยละ)": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
 			          }
 			        }
 			      ]
@@ -4821,6 +4921,16 @@ cultureInfo en-US
 			              "Agent": "Thesaurus"
 			            },
 			            "Weight": 0.492
+			          }
+			        },
+			        {
+			          "% ที่บันทึกด้วย IBRS": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
 			          }
 			        }
 			      ]

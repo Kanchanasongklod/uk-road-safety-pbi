@@ -2,11 +2,11 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "621fea731e5fe479bb02",
   "position": {
-    "x": 863.20197044334975,
+    "x": 950.98522167487681,
     "y": 175.56650246305418,
     "z": 1000,
-    "height": 350,
-    "width": 707.58620689655174,
+    "height": 465.51724137931035,
+    "width": 900.44334975369452,
     "tabOrder": 1000
   },
   "visual": {
@@ -21,7 +21,9 @@
                   {
                     "value": "หมายเหตุ",
                     "textStyle": {
-                      "fontSize": "12pt"
+                      "fontWeight": "bold",
+                      "fontFamily": "Arial",
+                      "fontSize": "16pt"
                     }
                   }
                 ]
@@ -29,9 +31,11 @@
               {
                 "textRuns": [
                   {
-                    "value": "ข้อจำกัด 3: ไม่มีข้อมูลปริมาณจราจรหรือระยะทางที่เดินทาง จึงบอกไม่ได้ว่าถนนแบบไหนเสี่ยงที่สุดเมื่อคิดต่อการใช้ถนน",
+                    "value": "แบบถนน: ",
                     "textStyle": {
-                      "fontSize": "12pt"
+                      "fontWeight": "bold",
+                      "fontFamily": "Arial",
+                      "fontSize": "16pt"
                     }
                   }
                 ]
@@ -39,9 +43,11 @@
               {
                 "textRuns": [
                   {
-                    "value": "ข้อจำกัด 8: แถวที่มีผู้บาดเจ็บน้อย อัตราแกว่งง่าย ตารางจึงแสดงเฉพาะแถวที่มีผู้บาดเจ็บตั้งแต่ 20 คน",
+                    "value": "Single carriageway = รถวิ่งสวนกันโดยไม่มีเกาะกลาง ",
                     "textStyle": {
-                      "fontSize": "12pt"
+                      "fontWeight": "bold",
+                      "fontFamily": "Arial",
+                      "fontSize": "16pt"
                     }
                   }
                 ]
@@ -49,9 +55,11 @@
               {
                 "textRuns": [
                   {
-                    "value": "ข้อจำกัด 11: ตำรวจแต่ละพื้นที่บันทึกความรุนแรงด้วยระบบตามการบาดเจ็บ (IBRS) ในสัดส่วนต่างกัน และยังไม่ได้แยกตรวจสัดส่วนนี้รายแบบถนน",
+                    "value": "Dual carriageway = มีเกาะกลางแบ่งทิศทาง ",
                     "textStyle": {
-                      "fontSize": "12pt"
+                      "fontWeight": "bold",
+                      "fontFamily": "Arial",
+                      "fontSize": "16pt"
                     }
                   }
                 ]
@@ -59,9 +67,135 @@
               {
                 "textRuns": [
                   {
-                    "value": "ข้อจำกัด 12: ผู้บาดเจ็บทุกกลุ่มรวม 2,086 คน (1.6%) ไม่ทราบแบบถนน (Unknown) และ 5 คนไม่ได้ระบุว่าเป็นเมืองหรือชนบท (Unallocated) ตารางไม่รวม 2 ค่านี้และไม่รวมแถวที่มีผู้บาดเจ็บไม่ถึง 20 คน ยอด Total จึงน้อยกว่าผู้บาดเจ็บทั้ง Great Britain",
+                    "value": "One way street = เดินรถทางเดียว",
                     "textStyle": {
-                      "fontSize": "12pt"
+                      "fontWeight": "bold",
+                      "fontFamily": "Arial",
+                      "fontSize": "16pt"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Roundabout = วงเวียน",
+                    "textStyle": {
+                      "fontWeight": "bold",
+                      "fontFamily": "Arial",
+                      "fontSize": "16pt"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Slip road = ทางเชื่อมเข้าออกถนนสายหลัก",
+                    "textStyle": {
+                      "fontWeight": "bold",
+                      "fontFamily": "Arial",
+                      "fontSize": "16pt"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Rural = ชนบท",
+                    "textStyle": {
+                      "fontWeight": "bold",
+                      "fontFamily": "Arial",
+                      "fontSize": "16pt"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Urban = เมือง",
+                    "textStyle": {
+                      "fontWeight": "bold",
+                      "fontFamily": "Arial",
+                      "fontSize": "16pt"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "ข้อจำกัด 3",
+                    "textStyle": {
+                      "fontWeight": "bold",
+                      "fontFamily": "Arial",
+                      "fontSize": "16pt"
+                    }
+                  },
+                  {
+                    "value": " : ไม่มีข้อมูลปริมาณจราจรหรือระยะทางที่เดินทาง จึงบอกไม่ได้ว่าถนนแบบไหนเสี่ยงที่สุดเมื่อคิดต่อการใช้ถนน",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "16pt"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "ข้อจำกัด 8",
+                    "textStyle": {
+                      "fontWeight": "bold",
+                      "fontFamily": "Arial",
+                      "fontSize": "16pt"
+                    }
+                  },
+                  {
+                    "value": " : แถวที่มีผู้บาดเจ็บน้อย อัตราแกว่งง่าย ตารางจึงแสดงเฉพาะแถวที่มีผู้บาดเจ็บตั้งแต่ 20 คน",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "16pt"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "ข้อจำกัด 11",
+                    "textStyle": {
+                      "fontWeight": "bold",
+                      "fontFamily": "Arial",
+                      "fontSize": "16pt"
+                    }
+                  },
+                  {
+                    "value": " : ตำรวจแต่ละพื้นที่บันทึกความรุนแรงด้วยระบบตามการบาดเจ็บ (IBRS) ในสัดส่วนต่างกัน และยังไม่ได้แยกตรวจสัดส่วนนี้รายแบบถนน",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "16pt"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "ข้อจำกัด 12",
+                    "textStyle": {
+                      "fontWeight": "bold",
+                      "fontFamily": "Arial",
+                      "fontSize": "16pt"
+                    }
+                  },
+                  {
+                    "value": " : ผู้บาดเจ็บทุกกลุ่มรวม 2,086 คน (1.6%) ไม่ทราบแบบถนน (Unknown) และ 5 คนไม่ได้ระบุว่าเป็นเมืองหรือชนบท (Unallocated) ตารางไม่รวม 2 ค่านี้และไม่รวมแถวที่มีผู้บาดเจ็บไม่ถึง 20 คน ยอด Total จึงน้อยกว่าผู้บาดเจ็บทั้ง Great Britain",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "16pt"
                     }
                   }
                 ]

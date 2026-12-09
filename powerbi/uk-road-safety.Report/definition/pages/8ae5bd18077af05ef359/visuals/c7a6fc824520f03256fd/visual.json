@@ -32,12 +32,43 @@
                 }
               },
               "queryRef": "Min(dim_area.Name)",
-              "nativeQueryRef": "district",
-              "displayName": "district"
+              "nativeQueryRef": "เขต",
+              "displayName": "เขต"
             }
           ]
         }
       }
+    },
+    "objects": {
+      "layout": [
+        {
+          "properties": {
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'middle'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "value": [
+        {
+          "properties": {
+            "horizontalAlignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "id": "default"
+          }
+        }
+      ]
     },
     "visualContainerObjects": {
       "general": [

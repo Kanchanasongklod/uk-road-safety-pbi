@@ -47,7 +47,8 @@
                 }
               },
               "queryRef": "_Measures.Casualties",
-              "nativeQueryRef": "Casualties"
+              "nativeQueryRef": "ผู้บาดเจ็บทุกระดับ",
+              "displayName": "ผู้บาดเจ็บทุกระดับ"
             }
           ]
         },
@@ -65,7 +66,8 @@
                 }
               },
               "queryRef": "_Measures.KSI per 100 Casualties",
-              "nativeQueryRef": "KSI per 100 Casualties"
+              "nativeQueryRef": "KSI ต่อผู้บาดเจ็บ 100 คน",
+              "displayName": "KSI ต่อผู้บาดเจ็บ 100 คน"
             }
           ]
         }

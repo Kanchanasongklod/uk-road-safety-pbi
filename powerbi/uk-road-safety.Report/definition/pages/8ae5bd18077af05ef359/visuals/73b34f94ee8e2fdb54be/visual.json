@@ -22,6 +22,7 @@
                     "value": "รายละเอียดพื้นที่",
                     "textStyle": {
                       "fontWeight": "bold",
+                      "fontFamily": "Arial",
                       "fontSize": "20pt"
                     }
                   }

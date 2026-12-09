@@ -2,8 +2,8 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "27fe70b85d99b1264412",
   "position": {
-    "x": 1643,
-    "y": 551,
+    "x": 950.98522167487681,
+    "y": 968.27586206896547,
     "z": 4000,
     "height": 50,
     "width": 200,
@@ -56,7 +56,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Clear all slicers'"
+                  "Value": "'ล้างตัวเลือก'"
                 }
               }
             },
@@ -96,6 +96,13 @@
               "expr": {
                 "Literal": {
                   "Value": "'Clear all slicers on this page'"
+                }
+              }
+            },
+            "tooltip": {
+              "expr": {
+                "Literal": {
+                  "Value": "'ล้างตัวเลือกในหน้านี้'"
                 }
               }
             }

@@ -3,10 +3,10 @@
   "name": "107e5cd85af3fc382b9c",
   "position": {
     "x": 50.541871921182263,
-    "y": 180,
+    "y": 179.55665024630542,
     "z": 0,
-    "height": 182.21674876847291,
-    "width": 396,
+    "height": 115,
+    "width": 396.35467980295567,
     "tabOrder": 5500
   },
   "visual": {
@@ -27,7 +27,8 @@
                 }
               },
               "queryRef": "_Measures.KSI",
-              "nativeQueryRef": "KSI"
+              "nativeQueryRef": "ผู้เสียชีวิตหรือบาดเจ็บสาหัส (KSI)",
+              "displayName": "ผู้เสียชีวิตหรือบาดเจ็บสาหัส (KSI)"
             }
           ]
         }
@@ -64,6 +65,20 @@
           "selector": {
             "metadata": "_Measures.KSI"
           }
+        },
+        {
+          "properties": {
+            "horizontalAlignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "id": "default"
+          }
         }
       ]
     },
@@ -74,7 +89,20 @@
             "altText": {
               "expr": {
                 "Literal": {
-                  "Value": "'ปี 2025 ทั้ง Great Britain มีผู้เสียชีวิตและบาดเจ็บสาหัส 29,918.4 คน เป็นค่าปรับแก้ตามวิธีของ DfT จึงมีทศนิยม'"
+                  "Value": "'ปี 2025 ทั้ง Great Britain มีผู้เสียชีวิตหรือบาดเจ็บสาหัส 29,918.4 คน เป็นค่าปรับแก้ตามวิธีของ DfT จึงมีทศนิยม'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
                 }
               }
             }

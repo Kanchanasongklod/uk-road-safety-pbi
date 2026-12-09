@@ -56,7 +56,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Clear all slicers'"
+                  "Value": "'ล้างตัวเลือก'"
                 }
               }
             },
@@ -70,6 +70,26 @@
           },
           "selector": {
             "id": "default"
+          }
+        }
+      ],
+      "rotation": [
+        {
+          "properties": {
+            "angle": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
+                }
+              }
+            },
+            "shapeAngle": {
+              "expr": {
+                "Literal": {
+                  "Value": "0L"
+                }
+              }
+            }
           }
         }
       ]
@@ -96,6 +116,13 @@
               "expr": {
                 "Literal": {
                   "Value": "'Clear all slicers on this page'"
+                }
+              }
+            },
+            "tooltip": {
+              "expr": {
+                "Literal": {
+                  "Value": "'ล้างตัวเลือกในหน้านี้'"
                 }
               }
             }

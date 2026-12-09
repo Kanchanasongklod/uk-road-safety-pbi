@@ -6,7 +6,7 @@
     "y": 175.56650246305418,
     "z": 0,
     "height": 879.16256157635462,
-    "width": 794.039408866995,
+    "width": 873.8423645320197,
     "tabOrder": 2000
   },
   "visual": {
@@ -27,8 +27,8 @@
                 }
               },
               "queryRef": "fact_collision.speed_limit",
-              "nativeQueryRef": "ความเร็วจำกัด (mph)",
-              "displayName": "ความเร็วจำกัด (mph)"
+              "nativeQueryRef": "ความเร็วจำกัด (ไมล์/ชม.)",
+              "displayName": "ความเร็วจำกัด (ไมล์/ชม.)"
             },
             {
               "field": {
@@ -72,7 +72,8 @@
                 }
               },
               "queryRef": "_Measures.Casualties",
-              "nativeQueryRef": "Casualties"
+              "nativeQueryRef": "ผู้บาดเจ็บทุกระดับ",
+              "displayName": "ผู้บาดเจ็บทุกระดับ"
             },
             {
               "field": {
@@ -86,7 +87,8 @@
                 }
               },
               "queryRef": "_Measures.KSI per 100 Casualties",
-              "nativeQueryRef": "KSI per 100 Casualties"
+              "nativeQueryRef": "KSI ต่อผู้บาดเจ็บ 100 คน",
+              "displayName": "KSI ต่อผู้บาดเจ็บ 100 คน"
             },
             {
               "field": {
@@ -100,7 +102,8 @@
                 }
               },
               "queryRef": "_Measures.Killed per 100 Casualties",
-              "nativeQueryRef": "Killed per 100 Casualties"
+              "nativeQueryRef": "ผู้เสียชีวิตต่อผู้บาดเจ็บ 100 คน",
+              "displayName": "ผู้เสียชีวิตต่อผู้บาดเจ็บ 100 คน"
             }
           ]
         }
@@ -239,7 +242,7 @@
             "altText": {
               "expr": {
                 "Literal": {
-                  "Value": "'ทุกกลุ่มผู้ใช้ถนน ปี 2025 Single carriageway ในชนบท 60 mph สูงสุด 31.9 จากผู้บาดเจ็บ 16,652 คน รองลงมา 50 mph 29.4 จาก 3,859 คน และ 20 mph 28.4 จาก 1,182 คน ส่วน Single carriageway ในเมือง 30 mph มีผู้บาดเจ็บมากที่สุด 39,855 คน อัตรา 23.2'"
+                  "Value": "'ทุกกลุ่มผู้ใช้ถนน ปี 2025 KSI ต่อผู้บาดเจ็บ 100 คน สูงสุดที่ Single carriageway ในชนบท 60 ไมล์ต่อชั่วโมง 31.9 จากผู้บาดเจ็บ 16,652 คน รองลงมา 50 ไมล์ต่อชั่วโมง 29.4 จาก 3,859 คน และ 20 ไมล์ต่อชั่วโมง 28.4 จาก 1,182 คน ส่วน Single carriageway ในเมือง 30 ไมล์ต่อชั่วโมงมีผู้บาดเจ็บมากที่สุด 39,855 คน อัตรา 23.2'"
                 }
               }
             }

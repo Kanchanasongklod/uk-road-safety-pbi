@@ -46,9 +46,9 @@
                 }
               },
               "queryRef": "dim_area.Name",
-              "nativeQueryRef": "district",
+              "nativeQueryRef": "เขต",
               "active": true,
-              "displayName": "district"
+              "displayName": "เขต"
             }
           ]
         },
@@ -66,7 +66,8 @@
                 }
               },
               "queryRef": "_Measures.Casualties",
-              "nativeQueryRef": "Casualties"
+              "nativeQueryRef": "ผู้บาดเจ็บทุกระดับ",
+              "displayName": "ผู้บาดเจ็บทุกระดับ"
             }
           ]
         }
@@ -103,7 +104,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'จำนวนผู้บาดเจ็บรายกลุ่มผู้ใช้ถนนใน 10 district แรก (คน)'"
+                  "Value": "'จำนวนผู้บาดเจ็บรายกลุ่มผู้ใช้ถนนใน 10 เขตแรก (คน)'"
                 }
               }
             }
@@ -129,7 +130,7 @@
             "altText": {
               "expr": {
                 "Literal": {
-                  "Value": "'ปี 2025 ทั้ง 10 district มีผู้บาดเจ็บรวม 4,987 คน เป็นจักรยานใน Westminster 464 จาก 1,253 คน และใน Kensington and Chelsea 230 จาก 614 คน ช่องว่างคือไม่มีผู้บาดเจ็บในกลุ่มนั้น'"
+                  "Value": "'ปี 2025 ทั้ง 10 เขตมีผู้บาดเจ็บรวม 4,987 คน เป็นจักรยานใน Westminster 464 จาก 1,253 คน และใน Kensington and Chelsea 230 จาก 614 คน ช่องว่างคือไม่มีผู้บาดเจ็บในกลุ่มนั้น'"
                 }
               }
             }

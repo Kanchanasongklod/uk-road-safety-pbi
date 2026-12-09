@@ -5,7 +5,7 @@
     "x": 526,
     "y": 180,
     "z": 1000,
-    "height": 182.21674876847291,
+    "height": 115,
     "width": 396,
     "tabOrder": 5250
   },
@@ -27,7 +27,8 @@
                 }
               },
               "queryRef": "_Measures.Killed",
-              "nativeQueryRef": "Killed"
+              "nativeQueryRef": "ผู้เสียชีวิต",
+              "displayName": "ผู้เสียชีวิต"
             }
           ]
         }
@@ -48,6 +49,20 @@
           "selector": {
             "metadata": "_Measures.Killed"
           }
+        },
+        {
+          "properties": {
+            "horizontalAlignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "id": "default"
+          }
         }
       ]
     },
@@ -67,23 +82,5 @@
       ]
     },
     "drillFilterOtherVisuals": true
-  },
-  "filterConfig": {
-    "filters": [
-      {
-        "name": "e2f310bb0014d7b5e451",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "_Measures"
-              }
-            },
-            "Property": "Killed"
-          }
-        },
-        "type": "Advanced"
-      }
-    ]
   }
 }

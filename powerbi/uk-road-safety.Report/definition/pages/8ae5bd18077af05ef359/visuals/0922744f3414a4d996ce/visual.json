@@ -27,11 +27,43 @@
                 }
               },
               "queryRef": "_Measures.Area Rank",
-              "nativeQueryRef": "Area Rank"
+              "nativeQueryRef": "อันดับ (จาก 348 เขต)",
+              "displayName": "อันดับ (จาก 348 เขต)"
             }
           ]
         }
       }
+    },
+    "objects": {
+      "layout": [
+        {
+          "properties": {
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'middle'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "value": [
+        {
+          "properties": {
+            "horizontalAlignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "id": "default"
+          }
+        }
+      ]
     },
     "visualContainerObjects": {
       "general": [
@@ -40,7 +72,7 @@
             "altText": {
               "expr": {
                 "Literal": {
-                  "Value": "'อันดับของพื้นที่นี้ตาม KSI ต่อประชากร 100,000 คน ปี 2025 อันดับ 1 คือสูงที่สุด พื้นที่ที่มีประชากรน้อยกว่า 20,000 คนไม่มีอันดับ'"
+                  "Value": "'อันดับของพื้นที่นี้ตามผู้เสียชีวิตหรือบาดเจ็บสาหัส (KSI) ต่อประชากร 100,000 คน ปี 2025 อันดับ 1 คือสูงที่สุด พื้นที่ที่มีประชากรน้อยกว่า 20,000 คนไม่มีอันดับ'"
                 }
               }
             }

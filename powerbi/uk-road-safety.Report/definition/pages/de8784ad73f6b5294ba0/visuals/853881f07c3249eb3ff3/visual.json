@@ -5,7 +5,7 @@
     "x": 1002,
     "y": 180,
     "z": 2000,
-    "height": 182,
+    "height": 115,
     "width": 396,
     "tabOrder": 5125
   },
@@ -27,7 +27,8 @@
                 }
               },
               "queryRef": "_Measures.Casualties",
-              "nativeQueryRef": "Casualties"
+              "nativeQueryRef": "ผู้บาดเจ็บทุกระดับ",
+              "displayName": "ผู้บาดเจ็บทุกระดับ"
             }
           ]
         }
@@ -47,6 +48,20 @@
           },
           "selector": {
             "metadata": "_Measures.Casualties"
+          }
+        },
+        {
+          "properties": {
+            "horizontalAlignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "id": "default"
           }
         }
       ]

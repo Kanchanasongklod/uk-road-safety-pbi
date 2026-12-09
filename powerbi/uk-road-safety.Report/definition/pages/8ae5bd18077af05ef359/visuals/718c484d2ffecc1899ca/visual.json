@@ -47,7 +47,8 @@
                 }
               },
               "queryRef": "_Measures.Casualties",
-              "nativeQueryRef": "Casualties"
+              "nativeQueryRef": "ผู้บาดเจ็บทุกระดับ",
+              "displayName": "ผู้บาดเจ็บทุกระดับ"
             }
           ]
         },
@@ -65,7 +66,8 @@
                 }
               },
               "queryRef": "_Measures.% of Casualties Diff vs GB (pp)",
-              "nativeQueryRef": "% of Casualties Diff vs GB (pp)"
+              "nativeQueryRef": "ส่วนต่างจาก Great Britain (จุดร้อยละ)",
+              "displayName": "ส่วนต่างจาก Great Britain (จุดร้อยละ)"
             }
           ]
         }

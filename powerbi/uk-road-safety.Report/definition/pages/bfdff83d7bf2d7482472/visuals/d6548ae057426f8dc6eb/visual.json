@@ -2,11 +2,11 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "d6548ae057426f8dc6eb",
   "position": {
-    "x": 50,
-    "y": 611,
+    "x": 50.541871921182263,
+    "y": 610.49261083743841,
     "z": 2000,
-    "height": 200,
-    "width": 986.89655172413791,
+    "height": 216.79802955665025,
+    "width": 1823.4975369458127,
     "tabOrder": 2000
   },
   "visual": {
@@ -21,7 +21,9 @@
                   {
                     "value": "หมายเหตุ",
                     "textStyle": {
-                      "fontSize": "12pt"
+                      "fontWeight": "bold",
+                      "fontFamily": "Arial",
+                      "fontSize": "16pt"
                     }
                   }
                 ]
@@ -29,9 +31,18 @@
               {
                 "textRuns": [
                   {
-                    "value": "ข้อจำกัด 3: ไม่มีข้อมูลการใช้ถนนแยกตามกลุ่มผู้ใช้ถนน สัดส่วนสูงจึงบอกไม่ได้ว่ากลุ่มนั้นเสี่ยงกว่าหรือแค่ใช้ถนนมากกว่า",
+                    "value": "ข้อจำกัด 3",
                     "textStyle": {
-                      "fontSize": "12pt"
+                      "fontWeight": "bold",
+                      "fontFamily": "Arial",
+                      "fontSize": "16pt"
+                    }
+                  },
+                  {
+                    "value": " : ไม่มีข้อมูลการใช้ถนนแยกตามกลุ่มผู้ใช้ถนน สัดส่วนสูงจึงบอกไม่ได้ว่ากลุ่มนั้นเสี่ยงกว่าหรือแค่ใช้ถนนมากกว่า",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "16pt"
                     }
                   }
                 ]
@@ -39,9 +50,18 @@
               {
                 "textRuns": [
                   {
-                    "value": "ข้อจำกัด 7: นับผู้บาดเจ็บตามพื้นที่ที่เกิดเหตุ Westminster และ Kensington and Chelsea อาจมีคนนอกเข้ามาทำงานหรือเที่ยว ผู้บาดเจ็บจึงอาจไม่ใช่คนในพื้นที่ ซึ่งข้อมูลชุดนี้ยืนยันไม่ได้",
+                    "value": "ข้อจำกัด 7",
                     "textStyle": {
-                      "fontSize": "12pt"
+                      "fontWeight": "bold",
+                      "fontFamily": "Arial",
+                      "fontSize": "16pt"
+                    }
+                  },
+                  {
+                    "value": " : นับผู้บาดเจ็บตามพื้นที่ที่เกิดเหตุ Westminster และ Kensington and Chelsea อาจมีคนนอกเข้ามาทำงานหรือเที่ยว ผู้บาดเจ็บจึงอาจไม่ใช่คนในพื้นที่ ซึ่งข้อมูลชุดนี้ยืนยันไม่ได้",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "16pt"
                     }
                   }
                 ]
@@ -49,9 +69,18 @@
               {
                 "textRuns": [
                   {
-                    "value": "ข้อจำกัด 8: กลุ่มที่มีคนน้อย สัดส่วนแกว่งง่าย ให้ดูจำนวนผู้บาดเจ็บในตารางขวาประกอบ",
+                    "value": "ข้อจำกัด 8",
                     "textStyle": {
-                      "fontSize": "12pt"
+                      "fontWeight": "bold",
+                      "fontFamily": "Arial",
+                      "fontSize": "16pt"
+                    }
+                  },
+                  {
+                    "value": " : กลุ่มที่มีคนน้อย สัดส่วนแกว่งง่าย ให้ดูจำนวนผู้บาดเจ็บในตารางขวาประกอบ",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "16pt"
                     }
                   }
                 ]
@@ -59,9 +88,21 @@
               {
                 "textRuns": [
                   {
-                    "value": "10 district แรก คือพื้นที่ที่มี KSI ต่อประชากร 100,000 คนสูงสุดในปี 2025 โดยอันดับ 10 กับ 11 สลับกันได้ด้วย KSI คนเดียว",
+                    "value": "10 เขตแรก คือเขตที่มีผู้เสียชีวิตหรือบาดเจ็บสาหัส (KSI) ต่อประชากร 100,000 คนสูงสุดในปี 2025 โดยอันดับ 10 กับ 11 สลับกันได้ด้วย KSI คนเดียว",
                     "textStyle": {
-                      "fontSize": "12pt"
+                      "fontFamily": "Arial",
+                      "fontSize": "16pt"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "จุดร้อยละ คือผลต่างของเปอร์เซ็นต์ เช่น 40% กับ 15% ต่างกัน 25 จุดร้อยละ",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "16pt"
                     }
                   }
                 ]
@@ -71,7 +112,8 @@
                   {
                     "value": "ช่องว่างในตารางขวา คือไม่มีผู้บาดเจ็บในกลุ่มนั้น",
                     "textStyle": {
-                      "fontSize": "12pt"
+                      "fontFamily": "Arial",
+                      "fontSize": "16pt"
                     }
                   }
                 ]

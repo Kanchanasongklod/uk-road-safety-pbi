@@ -2,11 +2,11 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "05d606cf345300f5a277",
   "position": {
-    "x": 1024,
-    "y": 67,
+    "x": 1024.1379310344828,
+    "y": 66.502463054187189,
     "z": 4000,
-    "height": 115.25835866261399,
-    "width": 256,
+    "height": 115.71428571428571,
+    "width": 255.3694581280788,
     "tabOrder": 7062
   },
   "visual": {
@@ -27,11 +27,43 @@
                 }
               },
               "queryRef": "_Measures.% Injury-based",
-              "nativeQueryRef": "% Injury-based"
+              "nativeQueryRef": "% ที่บันทึกด้วย IBRS",
+              "displayName": "% ที่บันทึกด้วย IBRS"
             }
           ]
         }
       }
+    },
+    "objects": {
+      "layout": [
+        {
+          "properties": {
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'middle'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "value": [
+        {
+          "properties": {
+            "horizontalAlignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "id": "default"
+          }
+        }
+      ]
     },
     "visualContainerObjects": {
       "general": [

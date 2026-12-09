@@ -46,9 +46,9 @@
                 }
               },
               "queryRef": "dim_area.Name",
-              "nativeQueryRef": "district",
+              "nativeQueryRef": "เขต",
               "active": true,
-              "displayName": "district"
+              "displayName": "เขต"
             }
           ]
         },
@@ -66,7 +66,8 @@
                 }
               },
               "queryRef": "_Measures.% of Casualties Diff vs GB (pp)",
-              "nativeQueryRef": "% of Casualties Diff vs GB (pp)"
+              "nativeQueryRef": "ส่วนต่างจาก Great Britain (จุดร้อยละ)",
+              "displayName": "ส่วนต่างจาก Great Britain (จุดร้อยละ)"
             }
           ]
         }
@@ -181,7 +182,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'สัดส่วนรถยนต์สูงกว่า Great Britain ใน 8 จาก 10 district แรก และรถจักรยานยนต์สูงกว่าใน 7 district (ส่วนต่าง จุดร้อยละ)'"
+                  "Value": "'ใน 10 เขตแรก ผู้ใช้รถยนต์มีสัดส่วนผู้บาดเจ็บสูงกว่าทั้ง Great Britain ใน 8 เขต และรถจักรยานยนต์ใน 7 เขต (ส่วนต่าง จุดร้อยละ)'"
                 }
               }
             }
@@ -207,7 +208,7 @@
             "altText": {
               "expr": {
                 "Literal": {
-                  "Value": "'ปี 2025 Westminster และ Kensington and Chelsea มีสัดส่วนจักรยานสูงกว่า Great Britain 24.5 และ 24.9 จุดร้อยละ และคนเดินถนนสูงกว่า 11.4 และ 6.2 ส่วนอีก 8 district รถยนต์สูงกว่า 0.7 ถึง 17.4 จุดร้อยละ ส่วนรถจักรยานยนต์สูงกว่าใน 7 จาก 10 district'"
+                  "Value": "'ปี 2025 Westminster และ Kensington and Chelsea มีสัดส่วนจักรยานสูงกว่า Great Britain 24.5 และ 24.9 จุดร้อยละ และคนเดินถนนสูงกว่า 11.4 และ 6.2 ส่วนอีก 8 เขต รถยนต์สูงกว่า 0.7 ถึง 17.4 จุดร้อยละ ส่วนรถจักรยานยนต์สูงกว่าใน 7 จาก 10 เขต'"
                 }
               }
             }

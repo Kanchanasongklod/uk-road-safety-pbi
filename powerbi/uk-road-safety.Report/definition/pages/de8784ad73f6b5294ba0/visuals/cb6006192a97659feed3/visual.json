@@ -5,7 +5,7 @@
     "x": 1478,
     "y": 180,
     "z": 3000,
-    "height": 182,
+    "height": 115,
     "width": 396,
     "tabOrder": 5062
   },
@@ -27,7 +27,8 @@
                 }
               },
               "queryRef": "_Measures.KSI per 100k GB",
-              "nativeQueryRef": "KSI per 100k GB"
+              "nativeQueryRef": "KSI ต่อประชากร 100,000 คน (ทั้ง Great Britain)",
+              "displayName": "KSI ต่อประชากร 100,000 คน (ทั้ง Great Britain)"
             }
           ]
         }
@@ -48,6 +49,20 @@
           "selector": {
             "metadata": "_Measures.KSI per 100k GB"
           }
+        },
+        {
+          "properties": {
+            "horizontalAlignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'center'"
+                }
+              }
+            }
+          },
+          "selector": {
+            "id": "default"
+          }
         }
       ]
     },
@@ -58,7 +73,7 @@
             "altText": {
               "expr": {
                 "Literal": {
-                  "Value": "'ปี 2025 ทั้ง Great Britain มีผู้เสียชีวิตและบาดเจ็บสาหัส 44.3 คนต่อประชากร 100,000 คน ใช้เทียบกับทุก district'"
+                  "Value": "'ปี 2025 ทั้ง Great Britain มีผู้เสียชีวิตหรือบาดเจ็บสาหัส 44.3 คนต่อประชากร 100,000 คน ใช้เทียบกับทุกเขต'"
                 }
               }
             }

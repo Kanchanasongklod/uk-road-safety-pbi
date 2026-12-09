@@ -2,11 +2,11 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
   "name": "81ee49112f4e27c93bf3",
   "position": {
-    "x": 840,
-    "y": 620,
+    "x": 840.59113300492606,
+    "y": 619.80295566502457,
     "z": 2000,
-    "height": 260,
-    "width": 960,
+    "height": 252.70935960591132,
+    "width": 1030.7881773399015,
     "tabOrder": 1000
   },
   "visual": {
@@ -21,6 +21,8 @@
                   {
                     "value": "หมายเหตุ",
                     "textStyle": {
+                      "fontWeight": "bold",
+                      "fontFamily": "Arial",
                       "fontSize": "12pt"
                     }
                   }
@@ -29,8 +31,17 @@
               {
                 "textRuns": [
                   {
-                    "value": "ข้อจำกัด 3: ไม่มีข้อมูลปริมาณจราจรหรือระยะทางที่เดินทาง จึงบอกไม่ได้ว่าช่วงเวลาไหนเสี่ยงที่สุดเมื่อคิดต่อการใช้ถนน",
+                    "value": "ข้อจำกัด 3",
                     "textStyle": {
+                      "fontWeight": "bold",
+                      "fontFamily": "Arial",
+                      "fontSize": "12pt"
+                    }
+                  },
+                  {
+                    "value": " : ไม่มีข้อมูลปริมาณจราจรหรือระยะทางที่เดินทาง จึงบอกไม่ได้ว่าช่วงเวลาไหนเสี่ยงที่สุดเมื่อคิดต่อการใช้ถนน",
+                    "textStyle": {
+                      "fontFamily": "Arial",
                       "fontSize": "12pt"
                     }
                   }
@@ -39,8 +50,17 @@
               {
                 "textRuns": [
                   {
-                    "value": "ข้อจำกัด 4: ไม่มีข้อมูลหมวกกันน็อก เข็มขัดนิรภัย หรือแอลกอฮอล์ จึงบอกไม่ได้ว่าควรรณรงค์เรื่องเหล่านี้หรือไม่",
+                    "value": "ข้อจำกัด 4",
                     "textStyle": {
+                      "fontWeight": "bold",
+                      "fontFamily": "Arial",
+                      "fontSize": "12pt"
+                    }
+                  },
+                  {
+                    "value": " : ไม่มีข้อมูลหมวกกันน็อก เข็มขัดนิรภัย หรือแอลกอฮอล์ จึงบอกไม่ได้ว่าควรรณรงค์เรื่องเหล่านี้หรือไม่",
+                    "textStyle": {
+                      "fontFamily": "Arial",
                       "fontSize": "12pt"
                     }
                   }
@@ -49,8 +69,17 @@
               {
                 "textRuns": [
                   {
-                    "value": "ข้อจำกัด 8: กลุ่มที่มีคนน้อย อัตราแกว่งง่าย ให้ชี้ที่แท่งเพื่อดูจำนวนผู้บาดเจ็บประกอบ",
+                    "value": "ข้อจำกัด 8",
                     "textStyle": {
+                      "fontWeight": "bold",
+                      "fontFamily": "Arial",
+                      "fontSize": "12pt"
+                    }
+                  },
+                  {
+                    "value": " : กลุ่มที่มีคนน้อย อัตราแกว่งง่าย ให้ชี้ที่แท่งเพื่อดูจำนวนผู้บาดเจ็บประกอบ",
+                    "textStyle": {
+                      "fontFamily": "Arial",
                       "fontSize": "12pt"
                     }
                   }
@@ -59,8 +88,17 @@
               {
                 "textRuns": [
                   {
-                    "value": "ข้อจำกัด 9: ข้อมูลบอกไม่ได้ว่าอัตราที่สูงมาจากเวลา ความมืด หรือแบบถนน เพราะยังไม่ได้ตรวจร่วมกัน",
+                    "value": "ข้อจำกัด 9",
                     "textStyle": {
+                      "fontWeight": "bold",
+                      "fontFamily": "Arial",
+                      "fontSize": "12pt"
+                    }
+                  },
+                  {
+                    "value": " : ข้อมูลบอกไม่ได้ว่าอัตราที่สูงมาจากเวลา ความมืด หรือแบบถนน เพราะยังไม่ได้ตรวจร่วมกัน",
+                    "textStyle": {
+                      "fontFamily": "Arial",
                       "fontSize": "12pt"
                     }
                   }
@@ -69,8 +107,17 @@
               {
                 "textRuns": [
                   {
-                    "value": "ข้อจำกัด 11: ตำรวจแต่ละพื้นที่บันทึกความรุนแรงด้วยระบบตามการบาดเจ็บ (IBRS) ในสัดส่วนต่างกัน และยังไม่ได้แยกตรวจสัดส่วนนี้รายช่วงเวลาและสภาพแสง",
+                    "value": "ข้อจำกัด 11",
                     "textStyle": {
+                      "fontWeight": "bold",
+                      "fontFamily": "Arial",
+                      "fontSize": "12pt"
+                    }
+                  },
+                  {
+                    "value": " : ตำรวจแต่ละพื้นที่บันทึกความรุนแรงด้วยระบบตามการบาดเจ็บ (IBRS) ในสัดส่วนต่างกัน และยังไม่ได้แยกตรวจสัดส่วนนี้รายช่วงเวลาและสภาพแสง",
+                    "textStyle": {
+                      "fontFamily": "Arial",
                       "fontSize": "12pt"
                     }
                   }
@@ -79,8 +126,17 @@
               {
                 "textRuns": [
                   {
-                    "value": "ข้อจำกัด 13: ช่วงเวลา 5 ช่วงเป็นช่วงที่กำหนดเอง ถ้าแบ่งต่างไป ช่วงที่สูงที่สุดอาจไม่ใช่ 00-06",
+                    "value": "ข้อจำกัด 13",
                     "textStyle": {
+                      "fontWeight": "bold",
+                      "fontFamily": "Arial",
+                      "fontSize": "12pt"
+                    }
+                  },
+                  {
+                    "value": " : ช่วงเวลา 5 ช่วงเป็นช่วงที่กำหนดเอง ถ้าแบ่งต่างไป ช่วงที่สูงที่สุดอาจไม่ใช่ 00-06",
+                    "textStyle": {
+                      "fontFamily": "Arial",
                       "fontSize": "12pt"
                     }
                   }
@@ -91,6 +147,29 @@
                   {
                     "value": "ไม่แสดงสภาพแสงที่ไม่ทราบ (ผู้บาดเจ็บทุกกลุ่มรวม 21 คน)",
                     "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "12pt"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "ช่วงเวลา คือชั่วโมงที่เกิดอุบัติเหตุ เช่น 00-06 คือตั้งแต่เที่ยงคืนถึงก่อน 7 โมงเช้า และ 07-09 คือ 7 โมงเช้าถึงก่อน 10 โมง",
+                    "textStyle": {
+                      "fontFamily": "Arial",
+                      "fontSize": "12pt"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "สภาพแสง: Daylight = กลางวัน · Darkness - lights lit = มืด มีไฟส่องสว่างและไฟติด · Darkness - lights unlit = มืด มีไฟส่องสว่างแต่ไฟไม่ติด · Darkness - no lighting = มืด ไม่มีไฟส่องสว่าง · Darkness - lighting unknown = มืด ไม่ทราบว่ามีไฟส่องสว่างหรือไม่",
+                    "textStyle": {
+                      "fontFamily": "Arial",
                       "fontSize": "12pt"
                     }
                   }
